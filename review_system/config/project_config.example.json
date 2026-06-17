@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project_name": "Story Vocabulary Review",
+  "episode_titles": {
+    "1": "Example Story 1",
+    "2": "Example Story 2"
+  },
+  "context_overrides": {
+    "example": {
+      "answer": "故事里的中文意思",
+      "hint": "给孩子的剧情提示"
+    }
+  },
+  "word_aliases": {
+    "misspelled": ["corrected"]
+  },
+  "notes": [
+    "Copy this file to project_config.json and adjust it for your own materials.",
+    "context_overrides are optional, but useful when a dictionary meaning differs from the story meaning."
+  ]
+}
+

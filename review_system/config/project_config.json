@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "project_name": "Story Vocabulary Review",
+  "episode_titles": {
+    "1": "Work and Play",
+    "2": "The Rainbow",
+    "3": "Pedro's Cough",
+    "4": "The Library",
+    "5": "The Camper Van",
+    "6": "Camping Holiday",
+    "7": "Compost",
+    "8": "Richard Rabbit Comes to Play",
+    "9": "Fun Run",
+    "10": "Washing",
+    "11": "Polly's Boat Trip",
+    "12": "Delphine Donkey"
+  },
+  "context_overrides": {
+    "gym": {
+      "answer": "健身房",
+      "hint": "羊妈妈说自己要去的地方"
+    },
+    "arrive": {
+      "answer": "到达",
+      "hint": "佩奇和苏西到了 playgroup"
+    },
+    "penny": {
+      "answer": "便士；一枚小钱",
+      "hint": "买东西付钱时说 one penny"
+    },
+    "enough": {
+      "answer": "足够的",
+      "hint": "佩德罗说钱不够"
+    },
+    "earned": {
+      "answer": "应得；辛苦后该得到",
+      "hint": "猪妈妈完成工作后说可以玩一局"
+    },
+    "spot": {
+      "answer": "找到；发现",
+      "hint": "玩找汽车颜色的游戏"
+    },
+    "favorite": {
+      "answer": "最喜欢的",
+      "hint": "favorite color 是最喜欢的颜色"
+    },
+    "store": {
+      "answer": "商店",
+      "hint": "山上看到冰淇淋店"
+    },
+    "mean": {
+      "answer": "意思是",
+      "hint": "佩奇问 catching 是什么意思"
+    },
+    "afraid": {
+      "answer": "恐怕",
+      "hint": "医生说药恐怕不太好吃"
+    },
+    "parents": {
+      "answer": "父母",
+      "hint": "放学时孩子们的父母来了"
+    },
+    "fallen": {
+      "answer": "睡着了；进入某种状态",
+      "hint": "fallen asleep = 睡着了"
+    },
+    "camper": {
+      "answer": "露营车的；露营者相关",
+      "hint": "camper van = 露营车"
+    },
+    "excited": {
+      "answer": "兴奋的",
+      "hint": "佩奇一家要去度假"
+    },
+    "standard": {
+      "answer": "标配的；原本就有的",
+      "hint": "导航是这辆车自带的配置"
+    },
+    "danger": {
+      "answer": "危险",
+      "hint": "导航提示油不够时的警告词"
+    },
+    "warning": {
+      "answer": "警告；提醒",
+      "hint": "油量不足的提示"
+    },
+    "plenty": {
+      "answer": "充足；很多",
+      "hint": "爸爸说警告会给很多时间"
+    },
+    "spare": {
+      "answer": "备用的",
+      "hint": "备用油罐"
+    },
+    "pour": {
+      "answer": "倒入",
+      "hint": "把油倒进发动机"
+    },
+    "completely": {
+      "answer": "完全地",
+      "hint": "发动机完全不见了"
+    },
+    "probably": {
+      "answer": "可能；大概",
+      "hint": "羊妈妈说自己可能只是犯傻"
+    },
+    "lifting": {
+      "answer": "升起；抬起",
+      "hint": "露营车车顶升起来"
+    },
+    "countryside": {
+      "answer": "乡下；郊外",
+      "hint": "一家人在乡下度假"
+    },
+    "spend": {
+      "answer": "花时间",
+      "hint": "花一天时间看大自然"
+    },
+    "nature": {
+      "answer": "大自然",
+      "hint": "看自然节目、观察自然"
+    },
+    "places": {
+      "answer": "地方",
+      "hint": "可以去玩的很多地方"
+    },
+    "tour": {
+      "answer": "游览；参观路线",
+      "hint": "土豆田参观和品尝"
+    },
+    "forest": {
+      "answer": "森林",
+      "hint": "Tree World 是满是树的大森林"
+    },
+    "field": {
+      "answer": "田地",
+      "hint": "potato fields = 土豆田"
+    },
+    "program": {
+      "answer": "电视节目",
+      "hint": "nature program = 自然节目"
+    },
+    "toasting": {
+      "answer": "词表疑似写错；故事里是 tasting，意思是品尝",
+      "hint": "potato tasting = 品尝土豆"
+    },
+    "interesting": {
+      "answer": "有意思的；有趣的",
+      "hint": "爸爸听到土豆城觉得有意思"
+    },
+    "line": {
+      "answer": "队伍；一排",
+      "hint": "医生让大家排成一排"
+    },
+    "adults": {
+      "answer": "成年人",
+      "hint": "买票时说两个大人、两个孩子"
+    },
+    "destination": {
+      "answer": "目的地",
+      "hint": "导航说你已经到达目的地"
+    },
+    "shortest": {
+      "answer": "最短的",
+      "hint": "妈妈问回家最短的路"
+    },
+    "wonder": {
+      "answer": "想知道；奇妙事物",
+      "hint": "I wonder 是我想知道；wonders of nature 是自然奇观"
+    },
+    "expecting": {
+      "answer": "预料；想到",
+      "hint": "爸爸没想到车会变成船"
+    },
+    "quite": {
+      "answer": "相当；太",
+      "hint": "not quite expecting = 没太想到"
+    },
+    "soup": {
+      "answer": "汤",
+      "hint": "爸爸做蔬菜汤"
+    },
+    "clear": {
+      "answer": "清理；收走",
+      "hint": "clear away vegetable peelings"
+    },
+    "peeling": {
+      "answer": "果皮；菜皮",
+      "hint": "vegetable peelings = 蔬菜皮"
+    },
+    "normal": {
+      "answer": "普通的；一般的",
+      "hint": "普通垃圾桶"
+    },
+    "sorts": {
+      "answer": "种类",
+      "hint": "all sorts of = 各种各样的"
+    },
+    "special": {
+      "answer": "特别的",
+      "hint": "送给爷爷的特别礼物"
+    },
+    "compost": {
+      "answer": "堆肥",
+      "hint": "果皮菜皮变成的肥料"
+    },
+    "heap": {
+      "answer": "堆",
+      "hint": "compost heap = 堆肥堆"
+    },
+    "rich": {
+      "answer": "肥沃的",
+      "hint": "rich earth = 肥沃的土"
+    },
+    "wooden": {
+      "answer": "木制的",
+      "hint": "wooden box = 木箱"
+    },
+    "bottom": {
+      "answer": "底部",
+      "hint": "堆肥从箱子底部出来"
+    },
+    "earth": {
+      "answer": "土；泥土",
+      "hint": "lovely rich earth"
+    },
+    "count": {
+      "answer": "数数",
+      "hint": "on the count of three = 数到三"
+    },
+    "shake": {
+      "answer": "摇动",
+      "hint": "摇苹果树"
+    },
+    "cores": {
+      "answer": "果核",
+      "hint": "apple cores = 苹果核"
+    },
+    "loaf": {
+      "answer": "一条；一块",
+      "hint": "a loaf of bread = 一条面包"
+    },
+    "earn": {
+      "answer": "应得；挣得",
+      "hint": "这一集主要出现 earned it"
+    },
+    "pay": {
+      "answer": "付款",
+      "hint": "下次来再付钱"
+    },
+    "hundred": {
+      "answer": "一百",
+      "hint": "a hundred pounds"
+    },
+    "flavors": {
+      "answer": "口味",
+      "hint": "冰淇淋口味"
+    },
+    "straight": {
+      "answer": "直的；笔直地",
+      "hint": "straight line = 直线"
+    },
+    "serious": {
+      "answer": "严重的",
+      "hint": "医生说咳嗽不严重"
+    },
+    "person": {
+      "answer": "人",
+      "hint": "一个有咳嗽的人可能传给别人"
+    },
+    "wide": {
+      "answer": "张大；宽的",
+      "hint": "open wide 是张大嘴；wide river 是宽阔的河"
+    },
+    "place": {
+      "answer": "地方",
+      "hint": "图书馆是借书的地方"
+    },
+    "concrete": {
+      "answer": "混凝土",
+      "hint": "爸爸借的那本无聊书"
+    },
+    "returning": {
+      "answer": "归还",
+      "hint": "还书"
+    },
+    "section": {
+      "answer": "区域；区",
+      "hint": "children section = 儿童区"
+    },
+    "sink": {
+      "answer": "水槽；洗手池",
+      "hint": "露营车按钮控制的水槽"
+    },
+    "press": {
+      "answer": "按；按下",
+      "hint": "press the button = 按按钮"
+    },
+    "strange": {
+      "answer": "奇怪的",
+      "hint": "爸爸看地图时觉得奇怪"
+    },
+    "future": {
+      "answer": "未来",
+      "hint": "car of the future = 未来汽车"
+    },
+    "current": {
+      "answer": "当前的；现在的",
+      "hint": "current road = 当前这条路"
+    },
+    "smoothly": {
+      "answer": "平稳地；顺畅地",
+      "hint": "油让发动机顺畅运行"
+    }
+  },
+  "notes": [
+    "episode_titles and context_overrides are project-specific data.",
+    "Keep this file local or replace it for another story collection."
+  ],
+  "word_aliases": {
+    "toasting": [
+      "tasting"
+    ]
+  }
+}

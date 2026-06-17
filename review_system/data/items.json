@@ -1,0 +1,2999 @@
+{
+  "version": 1,
+  "generated_at": "2026-06-17T10:09:10",
+  "workspace": "E:\\peppa pig\\season3",
+  "project_name": "Story Vocabulary Review",
+  "source_files": [
+    {
+      "path": "p1(full permission).pdf",
+      "size": 1250808,
+      "mtime": 1769588332.0,
+      "sha1": "50c4ad85b6b601872e2f74d4a0f7c5bcc5f9adfd"
+    },
+    {
+      "path": "p1-p7生词.pdf",
+      "size": 278394,
+      "mtime": 1781621158.6156385,
+      "sha1": "fa1e4db1b69e03f59194a29f40a4f48b68ac301b"
+    },
+    {
+      "path": "p2(full permission).pdf",
+      "size": 1291886,
+      "mtime": 1769588332.0,
+      "sha1": "ecfbadac9b525ee99fc3435d6caa9c7664c0925e"
+    },
+    {
+      "path": "p3(full permission).pdf",
+      "size": 1423365,
+      "mtime": 1769588332.0,
+      "sha1": "f41f6fe7a12a1435a0901ae724cf4b9938899f3c"
+    },
+    {
+      "path": "p4(full permission).pdf",
+      "size": 1571800,
+      "mtime": 1769588332.0,
+      "sha1": "2aac307f74a29d30fd2561ca5968dbe7f9ed45cd"
+    },
+    {
+      "path": "p5(full permission).pdf",
+      "size": 1221320,
+      "mtime": 1781620631.20759,
+      "sha1": "3ac13702ee939d5fce704f3126bbb7bf019033ef"
+    },
+    {
+      "path": "p6(full permission).pdf",
+      "size": 1261295,
+      "mtime": 1781620612.5738285,
+      "sha1": "b52da8f0a7f39242ff9627f5a395447148684abf"
+    },
+    {
+      "path": "p7(full permission).pdf",
+      "size": 1247486,
+      "mtime": 1781620984.153085,
+      "sha1": "fc7203dd61afc1e641370f4d7f0b6132507030e8"
+    }
+  ],
+  "stats": {
+    "scripts": 7,
+    "vocab_pdfs": 1,
+    "script_contexts": 502,
+    "items": 74,
+    "manual_items": 0,
+    "needs_review": 0,
+    "with_images": 74
+  },
+  "items": [
+    {
+      "id": "843d56c1feb16937",
+      "no": 1,
+      "word": "gym",
+      "normalized_word": "gym",
+      "question": "gym 在这个故事里是什么意思？",
+      "story_answer": "健身房",
+      "scene_hint": "羊妈妈说自己要去的地方",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "1 gym n. 体育馆，健身房 22 probably adv. 或许，大概",
+      "episode": "p1 Work and Play",
+      "speaker": "Mrs. Sheep",
+      "page": 8,
+      "sentence": "I'm going to be working very hard today…I'm off to the gym.",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p008.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Mrs. Sheep",
+          "page": 8,
+          "sentence": "I'm going to be working very hard today…I'm off to the gym.",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        },
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Peppa",
+          "page": 8,
+          "sentence": "What do you do at the gym?",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "04c53ef8b01c75a8",
+      "no": 2,
+      "word": "arrive",
+      "normalized_word": "arrive",
+      "question": "arrive 在这个故事里是什么意思？",
+      "story_answer": "到达",
+      "scene_hint": "佩奇和苏西到了 playgroup",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "2 arrive v. 到达 23 lifting n. 举起，提",
+      "episode": "p1 Work and Play",
+      "speaker": "Narrator",
+      "page": 9,
+      "sentence": "Peppa and Suzy have arrived at the play group.",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p009.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Narrator",
+          "page": 9,
+          "sentence": "Peppa and Suzy have arrived at the play group.",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        },
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Narrator",
+          "page": 9,
+          "sentence": "The family have arrived at the mountains.",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "87924f29cadea0f3",
+      "no": 3,
+      "word": "penny",
+      "normalized_word": "penny",
+      "question": "penny 在这个故事里是什么意思？",
+      "story_answer": "便士；一枚小钱",
+      "scene_hint": "买东西付钱时说 one penny",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "3 penny n. 便士 24 countryside n. 乡村，郊野",
+      "episode": "p1 Work and Play",
+      "speaker": "Peppa",
+      "page": 12,
+      "sentence": "That will be one of penny please.",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p012.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Peppa",
+          "page": 12,
+          "sentence": "That will be one of penny please.",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "c8369f94f95bb608",
+      "no": 4,
+      "word": "enough",
+      "normalized_word": "enough",
+      "question": "enough 在这个故事里是什么意思？",
+      "story_answer": "足够的",
+      "scene_hint": "佩德罗说钱不够",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "4 enough adv. 足够地； det. 足够的 25 spend",
+      "episode": "p1 Work and Play",
+      "speaker": "Pedro",
+      "page": 12,
+      "sentence": "Oh, I haven't got enough money.",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p012.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Pedro",
+          "page": 12,
+          "sentence": "Oh, I haven't got enough money.",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        },
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 13,
+          "sentence": "There, that should be enough oil.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "b4960392f8588999",
+      "no": 5,
+      "word": "earned",
+      "normalized_word": "earned",
+      "question": "earned 在这个故事里是什么意思？",
+      "story_answer": "应得；辛苦后该得到",
+      "scene_hint": "猪妈妈完成工作后说可以玩一局",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "5 earned 26 nature",
+      "episode": "p1 Work and Play",
+      "speaker": "Mummy",
+      "page": 16,
+      "sentence": "We've earned it.",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p016.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Mummy",
+          "page": 16,
+          "sentence": "We've earned it.",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "e48c773f59f65dcb",
+      "no": 6,
+      "word": "spot",
+      "normalized_word": "spot",
+      "question": "spot 在这个故事里是什么意思？",
+      "story_answer": "找到；发现",
+      "scene_hint": "玩找汽车颜色的游戏",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "6 spot 27 places",
+      "episode": "p2 The Rainbow",
+      "speaker": "Daddy",
+      "page": 3,
+      "sentence": "We each have to spot a car of our favorite color.",
+      "script_pdf": "p2(full permission).pdf",
+      "image_path": "data/page_images/2ba8711a36_p003.png",
+      "contexts": [
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Daddy",
+          "page": 3,
+          "sentence": "We each have to spot a car of our favorite color.",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "a21fb102ed00966a",
+      "no": 7,
+      "word": "favorite",
+      "normalized_word": "favorite",
+      "question": "favorite 在这个故事里是什么意思？",
+      "story_answer": "最喜欢的",
+      "scene_hint": "favorite color 是最喜欢的颜色",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "7 favorite 28 tour",
+      "episode": "p2 The Rainbow",
+      "speaker": "Daddy",
+      "page": 3,
+      "sentence": "We each have to spot a car of our favorite color.",
+      "script_pdf": "p2(full permission).pdf",
+      "image_path": "data/page_images/2ba8711a36_p003.png",
+      "contexts": [
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Daddy",
+          "page": 3,
+          "sentence": "We each have to spot a car of our favorite color.",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        },
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Daddy",
+          "page": 4,
+          "sentence": "My favorite color is green.",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        },
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Peppa",
+          "page": 4,
+          "sentence": "George, what's your favorite color?",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        },
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Narrator",
+          "page": 4,
+          "sentence": "George's favorite color is blue.",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        },
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Daddy",
+          "page": 5,
+          "sentence": "That's my favorite color.",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "d11aa4dc08fedf22",
+      "no": 8,
+      "word": "store",
+      "normalized_word": "store",
+      "question": "store 在这个故事里是什么意思？",
+      "story_answer": "商店",
+      "scene_hint": "山上看到冰淇淋店",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "8 store 29 forest n. 森林，林区",
+      "episode": "p2 The Rainbow",
+      "speaker": "Narrator",
+      "page": 10,
+      "sentence": "It's Miss Rabbit's ice cream store.",
+      "script_pdf": "p2(full permission).pdf",
+      "image_path": "data/page_images/2ba8711a36_p010.png",
+      "contexts": [
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Narrator",
+          "page": 10,
+          "sentence": "It's Miss Rabbit's ice cream store.",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "430950accd4e41ea",
+      "no": 9,
+      "word": "mean",
+      "normalized_word": "mean",
+      "question": "mean 在这个故事里是什么意思？",
+      "story_answer": "意思是",
+      "scene_hint": "佩奇问 catching 是什么意思",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "9 mean v. 表示，意思是，意味着 30 field",
+      "episode": "p3 Pedro's Cough",
+      "speaker": "Peppa",
+      "page": 6,
+      "sentence": "What do you mean \"catching\"?",
+      "script_pdf": "p3(full permission).pdf",
+      "image_path": "data/page_images/191a08eef7_p006.png",
+      "contexts": [
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Peppa",
+          "page": 6,
+          "sentence": "What do you mean \"catching\"?",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "03c80bdeb4d7a3da",
+      "no": 10,
+      "word": "afraid",
+      "normalized_word": "afraid",
+      "question": "afraid 在这个故事里是什么意思？",
+      "story_answer": "恐怕",
+      "scene_hint": "医生说药恐怕不太好吃",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "10 afraid 31 program",
+      "episode": "p3 Pedro's Cough",
+      "speaker": "Doctor",
+      "page": 7,
+      "sentence": "I'm afraid it doesn't taste very nice.",
+      "script_pdf": "p3(full permission).pdf",
+      "image_path": "data/page_images/191a08eef7_p007.png",
+      "contexts": [
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Doctor",
+          "page": 7,
+          "sentence": "I'm afraid it doesn't taste very nice.",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "a6ca9368ca3a9fe6",
+      "no": 11,
+      "word": "parents",
+      "normalized_word": "parents",
+      "question": "parents 在这个故事里是什么意思？",
+      "story_answer": "父母",
+      "scene_hint": "放学时孩子们的父母来了",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "11 parents 32 toasting",
+      "episode": "p3 Pedro's Cough",
+      "speaker": "Narrator",
+      "page": 10,
+      "sentence": "It is home time, and the children's parents are here to pick them up.",
+      "script_pdf": "p3(full permission).pdf",
+      "image_path": "data/page_images/191a08eef7_p010.png",
+      "contexts": [
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Narrator",
+          "page": 10,
+          "sentence": "It is home time, and the children's parents are here to pick them up.",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "0099a1c5fcf7338a",
+      "no": 12,
+      "word": "fallen",
+      "normalized_word": "fallen",
+      "question": "fallen 在这个故事里是什么意思？",
+      "story_answer": "睡着了；进入某种状态",
+      "scene_hint": "fallen asleep = 睡着了",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "12 fallen 33 interesting adj. 有趣的，吸引人的",
+      "episode": "p4 The Library",
+      "speaker": "Narrator",
+      "page": 7,
+      "sentence": "Peppa, George and Mommy Pig have fallen asleep.",
+      "script_pdf": "p4(full permission).pdf",
+      "image_path": "data/page_images/758f6dd669_p007.png",
+      "contexts": [
+        {
+          "episode": "p4 The Library",
+          "book_no": 4,
+          "speaker": "Narrator",
+          "page": 7,
+          "sentence": "Peppa, George and Mommy Pig have fallen asleep.",
+          "script_pdf": "p4(full permission).pdf",
+          "script_pdf_path": "p4(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "ecf5d3f75510b2bd",
+      "no": 13,
+      "word": "camper",
+      "normalized_word": "camper",
+      "question": "camper 在这个故事里是什么意思？",
+      "story_answer": "露营车的；露营者相关",
+      "scene_hint": "camper van = 露营车",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "13 camper n. 野营者，露营者 34 line",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 3,
+      "sentence": "It's a camper van.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p003.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 3,
+          "sentence": "It's a camper van.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 4,
+          "sentence": "This camper van has everything.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Peppa",
+          "page": 5,
+          "sentence": "We are going on holiday in a camper van.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Granddad Dog",
+          "page": 7,
+          "sentence": "You are driving a camper van T32 hundred, sat nav comes a standard.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Peppa",
+          "page": 8,
+          "sentence": "The camper van is talking.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "aac8d1caf8d65d8b",
+      "no": 14,
+      "word": "excited",
+      "normalized_word": "excited",
+      "question": "excited 在这个故事里是什么意思？",
+      "story_answer": "兴奋的",
+      "scene_hint": "佩奇一家要去度假",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "14 excited 35 adults n. 成年人；成年动物；成虫",
+      "episode": "p5 The Camper Van",
+      "speaker": "Narrator",
+      "page": 3,
+      "sentence": "Peppa and George are very excited today.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p003.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Narrator",
+          "page": 3,
+          "sentence": "Peppa and George are very excited today.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "dfc69537d6b07047",
+      "no": 15,
+      "word": "standard",
+      "normalized_word": "standard",
+      "question": "standard 在这个故事里是什么意思？",
+      "story_answer": "标配的；原本就有的",
+      "scene_hint": "导航是这辆车自带的配置",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "15 standard 36 destination n. 目的地",
+      "episode": "p5 The Camper Van",
+      "speaker": "Granddad Dog",
+      "page": 7,
+      "sentence": "You are driving a camper van T32 hundred, sat nav comes a standard.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p007.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Granddad Dog",
+          "page": 7,
+          "sentence": "You are driving a camper van T32 hundred, sat nav comes a standard.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "7d37098561d2328b",
+      "no": 16,
+      "word": "danger",
+      "normalized_word": "danger",
+      "question": "danger 在这个故事里是什么意思？",
+      "story_answer": "危险",
+      "scene_hint": "导航提示油不够时的警告词",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "16 danger 37 shortest",
+      "episode": "p5 The Camper Van",
+      "speaker": "Sat Nav",
+      "page": 10,
+      "sentence": "Danger, danger, oil is low.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p010.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Sat Nav",
+          "page": 10,
+          "sentence": "Danger, danger, oil is low.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "0b5cf47ba56f1cd3",
+      "no": 17,
+      "word": "warning",
+      "normalized_word": "warning",
+      "question": "warning 在这个故事里是什么意思？",
+      "story_answer": "警告；提醒",
+      "scene_hint": "油量不足的提示",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "17 warning 38 wonder",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 10,
+      "sentence": "No, these warnings always give you plenty of time.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p010.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 10,
+          "sentence": "No, these warnings always give you plenty of time.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "bb45a92524388852",
+      "no": 18,
+      "word": "plenty",
+      "normalized_word": "plenty",
+      "question": "plenty 在这个故事里是什么意思？",
+      "story_answer": "充足；很多",
+      "scene_hint": "爸爸说警告会给很多时间",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "18 plenty pron. 大量，丰富 39 expecting",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 10,
+      "sentence": "No, these warnings always give you plenty of time.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p010.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 10,
+          "sentence": "No, these warnings always give you plenty of time.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "4f05e822da28303a",
+      "no": 19,
+      "word": "spare",
+      "normalized_word": "spare",
+      "question": "spare 在这个故事里是什么意思？",
+      "story_answer": "备用的",
+      "scene_hint": "备用油罐",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "19 spare 40 quite",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 11,
+      "sentence": "Luckily I've got a spare can of oil.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p011.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 11,
+          "sentence": "Luckily I've got a spare can of oil.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "c01b7fcb05aeff8e",
+      "no": 20,
+      "word": "pour",
+      "normalized_word": "pour",
+      "question": "pour 在这个故事里是什么意思？",
+      "story_answer": "倒入",
+      "scene_hint": "把油倒进发动机",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "20 pour v. 注，倒，灌 41 soup n. 汤",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 11,
+      "sentence": "We simply pour the oil into the engine and oh …",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p011.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 11,
+          "sentence": "We simply pour the oil into the engine and oh …",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "bcff1438d4be283a",
+      "no": 21,
+      "word": "completely",
+      "normalized_word": "completely",
+      "question": "completely 在这个故事里是什么意思？",
+      "story_answer": "完全地",
+      "scene_hint": "发动机完全不见了",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "21 completely adv. 完全地 42 clear",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 12,
+      "sentence": "Yes, it's completely disappeared.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p012.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 12,
+          "sentence": "Yes, it's completely disappeared.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "6f0aa18235842bdc",
+      "no": 22,
+      "word": "probably",
+      "normalized_word": "probably",
+      "question": "probably 在这个故事里是什么意思？",
+      "story_answer": "可能；大概",
+      "scene_hint": "羊妈妈说自己可能只是犯傻",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "1 gym n. 体育馆，健身房 22 probably adv. 或许，大概",
+      "episode": "p5 The Camper Van",
+      "speaker": "Mrs. Sheep",
+      "page": 13,
+      "sentence": "I'm probably just being silly, but this looks a bit like an engine?",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p013.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Mrs. Sheep",
+          "page": 13,
+          "sentence": "I'm probably just being silly, but this looks a bit like an engine?",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "f0040c3680332c33",
+      "no": 23,
+      "word": "lifting",
+      "normalized_word": "lifting",
+      "question": "lifting 在这个故事里是什么意思？",
+      "story_answer": "升起；抬起",
+      "scene_hint": "露营车车顶升起来",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "2 arrive v. 到达 23 lifting n. 举起，提",
+      "episode": "p5 The Camper Van",
+      "speaker": "Narrator",
+      "page": 16,
+      "sentence": "The camper van's roof is lifting up.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p016.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Narrator",
+          "page": 16,
+          "sentence": "The camper van's roof is lifting up.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "2622f42a13707d20",
+      "no": 24,
+      "word": "countryside",
+      "normalized_word": "countryside",
+      "question": "countryside 在这个故事里是什么意思？",
+      "story_answer": "乡下；郊外",
+      "scene_hint": "一家人在乡下度假",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "3 penny n. 便士 24 countryside n. 乡村，郊野",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 3,
+      "sentence": "Since we are in the countryside, I thought we can spend the day looking at nature.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p003.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 3,
+          "sentence": "Since we are in the countryside, I thought we can spend the day looking at nature.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "f9e788d5342fb39b",
+      "no": 25,
+      "word": "spend",
+      "normalized_word": "spend",
+      "question": "spend 在这个故事里是什么意思？",
+      "story_answer": "花时间",
+      "scene_hint": "花一天时间看大自然",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "4 enough adv. 足够地； det. 足够的 25 spend",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 3,
+      "sentence": "Since we are in the countryside, I thought we can spend the day looking at nature.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p003.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 3,
+          "sentence": "Since we are in the countryside, I thought we can spend the day looking at nature.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "1759dd8664aa84f0",
+      "no": 26,
+      "word": "nature",
+      "normalized_word": "nature",
+      "question": "nature 在这个故事里是什么意思？",
+      "story_answer": "大自然",
+      "scene_hint": "看自然节目、观察自然",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "5 earned 26 nature",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 3,
+      "sentence": "Since we are in the countryside, I thought we can spend the day looking at nature.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p003.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 3,
+          "sentence": "Since we are in the countryside, I thought we can spend the day looking at nature.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Daddy",
+          "page": 4,
+          "sentence": "Let's watch a nature program.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Narrator",
+          "page": 4,
+          "sentence": "One of the wonders of nature--Birds",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "334fea93650f96bc",
+      "no": 27,
+      "word": "places",
+      "normalized_word": "places",
+      "question": "places 在这个故事里是什么意思？",
+      "story_answer": "地方",
+      "scene_hint": "可以去玩的很多地方",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "6 spot 27 places",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 5,
+      "sentence": "There're lots of fun places we can visit.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p005.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 5,
+          "sentence": "There're lots of fun places we can visit.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "218dd56fab6f1a37",
+      "no": 28,
+      "word": "tour",
+      "normalized_word": "tour",
+      "question": "tour 在这个故事里是什么意思？",
+      "story_answer": "游览；参观路线",
+      "scene_hint": "土豆田参观和品尝",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "7 favorite 28 tour",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 6,
+      "sentence": "There's a tour with potato fields ending with a potato tasting.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p006.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 6,
+          "sentence": "There's a tour with potato fields ending with a potato tasting.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "07ad16e7d8547cc4",
+      "no": 29,
+      "word": "forest",
+      "normalized_word": "forest",
+      "question": "forest 在这个故事里是什么意思？",
+      "story_answer": "森林",
+      "scene_hint": "Tree World 是满是树的大森林",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "8 store 29 forest n. 森林，林区",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 6,
+      "sentence": "T ree world is a big forest full of trees.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p006.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 6,
+          "sentence": "T ree world is a big forest full of trees.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "9d4db8b565b5a194",
+      "no": 30,
+      "word": "field",
+      "normalized_word": "field",
+      "question": "field 在这个故事里是什么意思？",
+      "story_answer": "田地",
+      "scene_hint": "potato fields = 土豆田",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "9 mean v. 表示，意思是，意味着 30 field",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 6,
+      "sentence": "There's a tour with potato fields ending with a potato tasting.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p006.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 6,
+          "sentence": "There's a tour with potato fields ending with a potato tasting.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "bb4791208c8fda5f",
+      "no": 31,
+      "word": "program",
+      "normalized_word": "program",
+      "question": "program 在这个故事里是什么意思？",
+      "story_answer": "电视节目",
+      "scene_hint": "nature program = 自然节目",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "10 afraid 31 program",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Daddy",
+      "page": 4,
+      "sentence": "Let's watch a nature program.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p004.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Daddy",
+          "page": 4,
+          "sentence": "Let's watch a nature program.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "0c79a7a2c2ac4476",
+      "no": 32,
+      "word": "toasting",
+      "normalized_word": "toasting",
+      "question": "toasting 在这个故事里是什么意思？",
+      "story_answer": "词表疑似写错；故事里是 tasting，意思是品尝",
+      "scene_hint": "potato tasting = 品尝土豆",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "11 parents 32 toasting",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 6,
+      "sentence": "There's a tour with potato fields ending with a potato tasting.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p006.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 6,
+          "sentence": "There's a tour with potato fields ending with a potato tasting.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "f76b29d80c15cb90",
+      "no": 33,
+      "word": "interesting",
+      "normalized_word": "interesting",
+      "question": "interesting 在这个故事里是什么意思？",
+      "story_answer": "有意思的；有趣的",
+      "scene_hint": "爸爸听到土豆城觉得有意思",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "12 fallen 33 interesting adj. 有趣的，吸引人的",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Daddy",
+      "page": 7,
+      "sentence": "Sounds interesting.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p007.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Daddy",
+          "page": 7,
+          "sentence": "Sounds interesting.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "bdf458e1adfb03f9",
+      "no": 34,
+      "word": "line",
+      "normalized_word": "line",
+      "question": "line 在这个故事里是什么意思？",
+      "story_answer": "队伍；一排",
+      "scene_hint": "医生让大家排成一排",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "13 camper n. 野营者，露营者 34 line",
+      "episode": "p3 Pedro's Cough",
+      "speaker": "Doctor",
+      "page": 12,
+      "sentence": "Stand in a line and open wide.",
+      "script_pdf": "p3(full permission).pdf",
+      "image_path": "data/page_images/191a08eef7_p012.png",
+      "contexts": [
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Doctor",
+          "page": 12,
+          "sentence": "Stand in a line and open wide.",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        },
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Sat Nav",
+          "page": 9,
+          "sentence": "Proceed on the current road in a straight line.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Sat Nav",
+          "page": 8,
+          "sentence": "Follow the road ahead in a straight line.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "f06086cd3e55a686",
+      "no": 35,
+      "word": "adults",
+      "normalized_word": "adults",
+      "question": "adults 在这个故事里是什么意思？",
+      "story_answer": "成年人",
+      "scene_hint": "买票时说两个大人、两个孩子",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "14 excited 35 adults n. 成年人；成年动物；成虫",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 9,
+      "sentence": "T wo adults and two children.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p009.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 9,
+          "sentence": "T wo adults and two children.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "71785c9cba6471bd",
+      "no": 36,
+      "word": "destination",
+      "normalized_word": "destination",
+      "question": "destination 在这个故事里是什么意思？",
+      "story_answer": "目的地",
+      "scene_hint": "导航说你已经到达目的地",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "15 standard 36 destination n. 目的地",
+      "episode": "p5 The Camper Van",
+      "speaker": "Sat Nav",
+      "page": 14,
+      "sentence": "You have reached your destination.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p014.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Sat Nav",
+          "page": 14,
+          "sentence": "You have reached your destination.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Sat Nav",
+          "page": 16,
+          "sentence": "You have reached your destination.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "3f442af919a3000e",
+      "no": 37,
+      "word": "shortest",
+      "normalized_word": "shortest",
+      "question": "shortest 在这个故事里是什么意思？",
+      "story_answer": "最短的",
+      "scene_hint": "妈妈问回家最短的路",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "16 danger 37 shortest",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Mummy",
+      "page": 14,
+      "sentence": "I wonder what's the shortest way home.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p014.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 14,
+          "sentence": "I wonder what's the shortest way home.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "9c9dc09123215f64",
+      "no": 38,
+      "word": "wonder",
+      "normalized_word": "wonder",
+      "question": "wonder 在这个故事里是什么意思？",
+      "story_answer": "想知道；奇妙事物",
+      "scene_hint": "I wonder 是我想知道；wonders of nature 是自然奇观",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "17 warning 38 wonder",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Narrator",
+      "page": 4,
+      "sentence": "One of the wonders of nature--Birds",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p004.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Narrator",
+          "page": 4,
+          "sentence": "One of the wonders of nature--Birds",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 14,
+          "sentence": "I wonder what's the shortest way home.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "d71872532da892e6",
+      "no": 39,
+      "word": "expecting",
+      "normalized_word": "expecting",
+      "question": "expecting 在这个故事里是什么意思？",
+      "story_answer": "预料；想到",
+      "scene_hint": "爸爸没想到车会变成船",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "18 plenty pron. 大量，丰富 39 expecting",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Daddy",
+      "page": 15,
+      "sentence": "I wasn't quite expecting that.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p015.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Daddy",
+          "page": 15,
+          "sentence": "I wasn't quite expecting that.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "f31a9efa2571039a",
+      "no": 40,
+      "word": "quite",
+      "normalized_word": "quite",
+      "question": "quite 在这个故事里是什么意思？",
+      "story_answer": "相当；太",
+      "scene_hint": "not quite expecting = 没太想到",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "19 spare 40 quite",
+      "episode": "p6 Camping Holiday",
+      "speaker": "Daddy",
+      "page": 15,
+      "sentence": "I wasn't quite expecting that.",
+      "script_pdf": "p6(full permission).pdf",
+      "image_path": "data/page_images/0cfd34c506_p015.png",
+      "contexts": [
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Daddy",
+          "page": 15,
+          "sentence": "I wasn't quite expecting that.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "cc562d2d9a7c4fea",
+      "no": 41,
+      "word": "soup",
+      "normalized_word": "soup",
+      "question": "soup 在这个故事里是什么意思？",
+      "story_answer": "汤",
+      "scene_hint": "爸爸做蔬菜汤",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "20 pour v. 注，倒，灌 41 soup n. 汤",
+      "episode": "p7 Compost",
+      "speaker": "Narrator",
+      "page": 3,
+      "sentence": "Daddy pig is making vegetable soup for lunch.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p003.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Narrator",
+          "page": 3,
+          "sentence": "Daddy pig is making vegetable soup for lunch.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "9623073cb0bfbe9b",
+      "no": 42,
+      "word": "clear",
+      "normalized_word": "clear",
+      "question": "clear 在这个故事里是什么意思？",
+      "story_answer": "清理；收走",
+      "scene_hint": "clear away vegetable peelings",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "21 completely adv. 完全地 42 clear",
+      "episode": "p7 Compost",
+      "speaker": "Daddy",
+      "page": 3,
+      "sentence": "Can you clear away all these vegetable peelings?",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p003.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Daddy",
+          "page": 3,
+          "sentence": "Can you clear away all these vegetable peelings?",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "dad3623ca519c2eb",
+      "no": 43,
+      "word": "peeling",
+      "normalized_word": "peeling",
+      "question": "peeling 在这个故事里是什么意思？",
+      "story_answer": "果皮；菜皮",
+      "scene_hint": "vegetable peelings = 蔬菜皮",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "43 peeling 64 wide adj. 广泛的",
+      "episode": "p7 Compost",
+      "speaker": "Daddy",
+      "page": 3,
+      "sentence": "Can you clear away all these vegetable peelings?",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p003.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Daddy",
+          "page": 3,
+          "sentence": "Can you clear away all these vegetable peelings?",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Mummy",
+          "page": 4,
+          "sentence": "Vegetable peelings don't go in the normal bin.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Peppa",
+          "page": 5,
+          "sentence": "Do granny and grandpa pig eat potato peelings?",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Narrator",
+          "page": 7,
+          "sentence": "Mummy pig Peppa and George are taking the vegetable peelings over to granny and grandpa pig's house.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 8,
+          "sentence": "Vegetable peelings.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "0649505533fe1e9d",
+      "no": 44,
+      "word": "normal",
+      "normalized_word": "normal",
+      "question": "normal 在这个故事里是什么意思？",
+      "story_answer": "普通的；一般的",
+      "scene_hint": "普通垃圾桶",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "44 normal 65 place",
+      "episode": "p7 Compost",
+      "speaker": "Mummy",
+      "page": 4,
+      "sentence": "Vegetable peelings don't go in the normal bin.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p004.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Mummy",
+          "page": 4,
+          "sentence": "Vegetable peelings don't go in the normal bin.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "03d4d1e0ecdca917",
+      "no": 45,
+      "word": "sorts",
+      "normalized_word": "sorts",
+      "question": "sorts 在这个故事里是什么意思？",
+      "story_answer": "种类",
+      "scene_hint": "all sorts of = 各种各样的",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "45 sorts n. 种类 66 concrete adj. 具体的",
+      "episode": "p7 Compost",
+      "speaker": "Mummy",
+      "page": 5,
+      "sentence": "And there are onions and carrots and all sorts of fruit and vegetable leftovers in here.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p005.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Mummy",
+          "page": 5,
+          "sentence": "And there are onions and carrots and all sorts of fruit and vegetable leftovers in here.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "ff7a2d2583c7fbad",
+      "no": 46,
+      "word": "special",
+      "normalized_word": "special",
+      "question": "special 在这个故事里是什么意思？",
+      "story_answer": "特别的",
+      "scene_hint": "送给爷爷的特别礼物",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "46 special 67 returning",
+      "episode": "p7 Compost",
+      "speaker": "Peppa",
+      "page": 8,
+      "sentence": "We've got a special present for you.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p008.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Peppa",
+          "page": 8,
+          "sentence": "We've got a special present for you.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "3b179fd8dab3a3ae",
+      "no": 47,
+      "word": "compost",
+      "normalized_word": "compost",
+      "question": "compost 在这个故事里是什么意思？",
+      "story_answer": "堆肥",
+      "scene_hint": "果皮菜皮变成的肥料",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "47 compost 68 section n. 部分；阶层；部门",
+      "episode": "p7 Compost",
+      "speaker": "Grandpa",
+      "page": 8,
+      "sentence": "These peelings are for my compost heap.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p008.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 8,
+          "sentence": "These peelings are for my compost heap.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 9,
+          "sentence": "I put these peelings in the top and then out of the bottom comes lovely rich earth Called 'compost'",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Narrator",
+          "page": 10,
+          "sentence": "The worms turned all the fruit and vegetables into compost.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Peppa",
+          "page": 11,
+          "sentence": "Grandpa, can we find some more wriggly worms for your composting?",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Peppa",
+          "page": 12,
+          "sentence": "And turn it all into compost.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "c1b238fa585cecd9",
+      "no": 48,
+      "word": "heap",
+      "normalized_word": "heap",
+      "question": "heap 在这个故事里是什么意思？",
+      "story_answer": "堆",
+      "scene_hint": "compost heap = 堆肥堆",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "48 heap 69 sink",
+      "episode": "p7 Compost",
+      "speaker": "Grandpa",
+      "page": 8,
+      "sentence": "These peelings are for my compost heap.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p008.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 8,
+          "sentence": "These peelings are for my compost heap.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "09bb66449026a2c5",
+      "no": 49,
+      "word": "rich",
+      "normalized_word": "rich",
+      "question": "rich 在这个故事里是什么意思？",
+      "story_answer": "肥沃的",
+      "scene_hint": "rich earth = 肥沃的土",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "49 rich 70 press",
+      "episode": "p7 Compost",
+      "speaker": "Grandpa",
+      "page": 9,
+      "sentence": "I put these peelings in the top and then out of the bottom comes lovely rich earth Called 'compost'",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p009.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 9,
+          "sentence": "I put these peelings in the top and then out of the bottom comes lovely rich earth Called 'compost'",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "59bfaa4d3c965640",
+      "no": 50,
+      "word": "wooden",
+      "normalized_word": "wooden",
+      "question": "wooden 在这个故事里是什么意思？",
+      "story_answer": "木制的",
+      "scene_hint": "wooden box = 木箱",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "50 wooden adj. 木制的，木质的 71 strange adj. 奇怪的；陌生的",
+      "episode": "p7 Compost",
+      "speaker": "Peppa",
+      "page": 9,
+      "sentence": "It's a wooden box.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p009.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Peppa",
+          "page": 9,
+          "sentence": "It's a wooden box.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 9,
+          "sentence": "But it's a very clever wooden box.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "01a73c9c8d63a442",
+      "no": 51,
+      "word": "bottom",
+      "normalized_word": "bottom",
+      "question": "bottom 在这个故事里是什么意思？",
+      "story_answer": "底部",
+      "scene_hint": "堆肥从箱子底部出来",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "51 bottom n. 底部 72 future",
+      "episode": "p7 Compost",
+      "speaker": "Grandpa",
+      "page": 9,
+      "sentence": "I put these peelings in the top and then out of the bottom comes lovely rich earth Called 'compost'",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p009.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 9,
+          "sentence": "I put these peelings in the top and then out of the bottom comes lovely rich earth Called 'compost'",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "fe19728b83d925e3",
+      "no": 52,
+      "word": "earth",
+      "normalized_word": "earth",
+      "question": "earth 在这个故事里是什么意思？",
+      "story_answer": "土；泥土",
+      "scene_hint": "lovely rich earth",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "52 earth 73 current adj. 当前的，现在的",
+      "episode": "p7 Compost",
+      "speaker": "Grandpa",
+      "page": 9,
+      "sentence": "I put these peelings in the top and then out of the bottom comes lovely rich earth Called 'compost'",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p009.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 9,
+          "sentence": "I put these peelings in the top and then out of the bottom comes lovely rich earth Called 'compost'",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "adfc30125c2b1c0f",
+      "no": 53,
+      "word": "count",
+      "normalized_word": "count",
+      "question": "count 在这个故事里是什么意思？",
+      "story_answer": "数数",
+      "scene_hint": "on the count of three = 数到三",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "53 count v. 计算；重要，有价值 74 smoothly",
+      "episode": "p7 Compost",
+      "speaker": "Granny",
+      "page": 15,
+      "sentence": "On the count of three, shake the tree as much as you can.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p015.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Granny",
+          "page": 15,
+          "sentence": "On the count of three, shake the tree as much as you can.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "7db86f8473209066",
+      "no": 54,
+      "word": "shake",
+      "normalized_word": "shake",
+      "question": "shake 在这个故事里是什么意思？",
+      "story_answer": "摇动",
+      "scene_hint": "摇苹果树",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "54 shake",
+      "episode": "p7 Compost",
+      "speaker": "Granny",
+      "page": 15,
+      "sentence": "On the count of three, shake the tree as much as you can.",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p015.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Granny",
+          "page": 15,
+          "sentence": "On the count of three, shake the tree as much as you can.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "1ad384a97cbcca77",
+      "no": 55,
+      "word": "cores",
+      "normalized_word": "cores",
+      "question": "cores 在这个故事里是什么意思？",
+      "story_answer": "果核",
+      "scene_hint": "apple cores = 苹果核",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "55 cores",
+      "episode": "p7 Compost",
+      "speaker": "Grandpa",
+      "page": 17,
+      "sentence": "And can you guess what we do with the apple cores?",
+      "script_pdf": "p7(full permission).pdf",
+      "image_path": "data/page_images/2f1dc919d9_p017.png",
+      "contexts": [
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Grandpa",
+          "page": 17,
+          "sentence": "And can you guess what we do with the apple cores?",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        },
+        {
+          "episode": "p7 Compost",
+          "book_no": 7,
+          "speaker": "Narrator",
+          "page": 17,
+          "sentence": "The apple cores go into the compost for the worms.",
+          "script_pdf": "p7(full permission).pdf",
+          "script_pdf_path": "p7(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "f96850f0c85a6374",
+      "no": 56,
+      "word": "loaf",
+      "normalized_word": "loaf",
+      "question": "loaf 在这个故事里是什么意思？",
+      "story_answer": "一条；一块",
+      "scene_hint": "a loaf of bread = 一条面包",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "56 loaf n. 一条（面包）",
+      "episode": "p1 Work and Play",
+      "speaker": "Pedro",
+      "page": 12,
+      "sentence": "Hello shopkeeper, can I have a loaf of bread please?",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p012.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Pedro",
+          "page": 12,
+          "sentence": "Hello shopkeeper, can I have a loaf of bread please?",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "e422d7650d88c894",
+      "no": 57,
+      "word": "earn",
+      "normalized_word": "earn",
+      "question": "earn 在这个故事里是什么意思？",
+      "story_answer": "应得；挣得",
+      "scene_hint": "这一集主要出现 earned it",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "57 earn v. 挣得，挣钱；赢得",
+      "episode": "p1 Work and Play",
+      "speaker": "Mummy",
+      "page": 16,
+      "sentence": "We've earned it.",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p016.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Mummy",
+          "page": 16,
+          "sentence": "We've earned it.",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "677f6691c5e62bac",
+      "no": 58,
+      "word": "pay",
+      "normalized_word": "pay",
+      "question": "pay 在这个故事里是什么意思？",
+      "story_answer": "付款",
+      "scene_hint": "下次来再付钱",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "58 pay",
+      "episode": "p1 Work and Play",
+      "speaker": "Peppa",
+      "page": 12,
+      "sentence": "You can pay us next time you come in.",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p012.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Peppa",
+          "page": 12,
+          "sentence": "You can pay us next time you come in.",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "8fbd72a14ff7d49c",
+      "no": 59,
+      "word": "hundred",
+      "normalized_word": "hundred",
+      "question": "hundred 在这个故事里是什么意思？",
+      "story_answer": "一百",
+      "scene_hint": "a hundred pounds",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "59 hundred num. 百，百个；许多",
+      "episode": "p1 Work and Play",
+      "speaker": "Peppa",
+      "page": 11,
+      "sentence": "That will be a hundred pounds please… Thank you.",
+      "script_pdf": "p1(full permission).pdf",
+      "image_path": "data/page_images/5946196457_p011.png",
+      "contexts": [
+        {
+          "episode": "p1 Work and Play",
+          "book_no": 1,
+          "speaker": "Peppa",
+          "page": 11,
+          "sentence": "That will be a hundred pounds please… Thank you.",
+          "script_pdf": "p1(full permission).pdf",
+          "script_pdf_path": "p1(full permission).pdf"
+        },
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Granddad Dog",
+          "page": 7,
+          "sentence": "You are driving a camper van T32 hundred, sat nav comes a standard.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "c9149de504dd7ade",
+      "no": 60,
+      "word": "flavors",
+      "normalized_word": "flavors",
+      "question": "flavors 在这个故事里是什么意思？",
+      "story_answer": "口味",
+      "scene_hint": "冰淇淋口味",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "60 flavors",
+      "episode": "p2 The Rainbow",
+      "speaker": "Miss Rabbit",
+      "page": 10,
+      "sentence": "What flavors would you like?",
+      "script_pdf": "p2(full permission).pdf",
+      "image_path": "data/page_images/2ba8711a36_p010.png",
+      "contexts": [
+        {
+          "episode": "p2 The Rainbow",
+          "book_no": 2,
+          "speaker": "Miss Rabbit",
+          "page": 10,
+          "sentence": "What flavors would you like?",
+          "script_pdf": "p2(full permission).pdf",
+          "script_pdf_path": "p2(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "6d596bc203ba1731",
+      "no": 61,
+      "word": "straight",
+      "normalized_word": "straight",
+      "question": "straight 在这个故事里是什么意思？",
+      "story_answer": "直的；笔直地",
+      "scene_hint": "straight line = 直线",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "61 straight",
+      "episode": "p3 Pedro's Cough",
+      "speaker": "Doctor",
+      "page": 4,
+      "sentence": "I'll come straight away.",
+      "script_pdf": "p3(full permission).pdf",
+      "image_path": "data/page_images/191a08eef7_p004.png",
+      "contexts": [
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Doctor",
+          "page": 4,
+          "sentence": "I'll come straight away.",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        },
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Sat Nav",
+          "page": 9,
+          "sentence": "Proceed on the current road in a straight line.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Sat Nav",
+          "page": 8,
+          "sentence": "Follow the road ahead in a straight line.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Sat Nav",
+          "page": 14,
+          "sentence": "Drive straight ahead into the river.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "93dddd8e6f28e518",
+      "no": 62,
+      "word": "serious",
+      "normalized_word": "serious",
+      "question": "serious 在这个故事里是什么意思？",
+      "story_answer": "严重的",
+      "scene_hint": "医生说咳嗽不严重",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "62 serious",
+      "episode": "p3 Pedro's Cough",
+      "speaker": "Doctor",
+      "page": 6,
+      "sentence": "It's nothing serious, but Pedro's cough may be catching.",
+      "script_pdf": "p3(full permission).pdf",
+      "image_path": "data/page_images/191a08eef7_p006.png",
+      "contexts": [
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Doctor",
+          "page": 6,
+          "sentence": "It's nothing serious, but Pedro's cough may be catching.",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "22a19f1350708b22",
+      "no": 63,
+      "word": "person",
+      "normalized_word": "person",
+      "question": "person 在这个故事里是什么意思？",
+      "story_answer": "人",
+      "scene_hint": "一个有咳嗽的人可能传给别人",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "63 person n. 人",
+      "episode": "p3 Pedro's Cough",
+      "speaker": "Doctor",
+      "page": 6,
+      "sentence": "When one person has a cough, sometimes other people get that cough, too.",
+      "script_pdf": "p3(full permission).pdf",
+      "image_path": "data/page_images/191a08eef7_p006.png",
+      "contexts": [
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Doctor",
+          "page": 6,
+          "sentence": "When one person has a cough, sometimes other people get that cough, too.",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "9d880e82b77cbcc6",
+      "no": 64,
+      "word": "wide",
+      "normalized_word": "wide",
+      "question": "wide 在这个故事里是什么意思？",
+      "story_answer": "张大；宽的",
+      "scene_hint": "open wide 是张大嘴；wide river 是宽阔的河",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "43 peeling 64 wide adj. 广泛的",
+      "episode": "p3 Pedro's Cough",
+      "speaker": "Doctor",
+      "page": 8,
+      "sentence": "Open wide.",
+      "script_pdf": "p3(full permission).pdf",
+      "image_path": "data/page_images/191a08eef7_p008.png",
+      "contexts": [
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Doctor",
+          "page": 8,
+          "sentence": "Open wide.",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        },
+        {
+          "episode": "p3 Pedro's Cough",
+          "book_no": 3,
+          "speaker": "Doctor",
+          "page": 12,
+          "sentence": "Stand in a line and open wide.",
+          "script_pdf": "p3(full permission).pdf",
+          "script_pdf_path": "p3(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 7,
+          "sentence": "It's a wide river full of ducks.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "de9856ad2df42328",
+      "no": 65,
+      "word": "place",
+      "normalized_word": "place",
+      "question": "place 在这个故事里是什么意思？",
+      "story_answer": "地方",
+      "scene_hint": "图书馆是借书的地方",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "44 normal 65 place",
+      "episode": "p4 The Library",
+      "speaker": "Daddy",
+      "page": 5,
+      "sentence": "It's a place you borrow books from and when you finish reading them, you take them back.",
+      "script_pdf": "p4(full permission).pdf",
+      "image_path": "data/page_images/758f6dd669_p005.png",
+      "contexts": [
+        {
+          "episode": "p4 The Library",
+          "book_no": 4,
+          "speaker": "Daddy",
+          "page": 5,
+          "sentence": "It's a place you borrow books from and when you finish reading them, you take them back.",
+          "script_pdf": "p4(full permission).pdf",
+          "script_pdf_path": "p4(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Mummy",
+          "page": 5,
+          "sentence": "There're lots of fun places we can visit.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "f5e981fb8088fb91",
+      "no": 66,
+      "word": "concrete",
+      "normalized_word": "concrete",
+      "question": "concrete 在这个故事里是什么意思？",
+      "story_answer": "混凝土",
+      "scene_hint": "爸爸借的那本无聊书",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "45 sorts n. 种类 66 concrete adj. 具体的",
+      "episode": "p4 The Library",
+      "speaker": "Mummy",
+      "page": 4,
+      "sentence": "The wonderful world of concrete.",
+      "script_pdf": "p4(full permission).pdf",
+      "image_path": "data/page_images/758f6dd669_p004.png",
+      "contexts": [
+        {
+          "episode": "p4 The Library",
+          "book_no": 4,
+          "speaker": "Mummy",
+          "page": 4,
+          "sentence": "The wonderful world of concrete.",
+          "script_pdf": "p4(full permission).pdf",
+          "script_pdf_path": "p4(full permission).pdf"
+        },
+        {
+          "episode": "p4 The Library",
+          "book_no": 4,
+          "speaker": "Daddy",
+          "page": 7,
+          "sentence": "The wonderful world of concrete.",
+          "script_pdf": "p4(full permission).pdf",
+          "script_pdf_path": "p4(full permission).pdf"
+        },
+        {
+          "episode": "p4 The Library",
+          "book_no": 4,
+          "speaker": "Daddy",
+          "page": 14,
+          "sentence": "Look what I've found, Further Adventures in the World of Concrete!",
+          "script_pdf": "p4(full permission).pdf",
+          "script_pdf_path": "p4(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "9d2a8a1b386f2a58",
+      "no": 67,
+      "word": "returning",
+      "normalized_word": "returning",
+      "question": "returning 在这个故事里是什么意思？",
+      "story_answer": "归还",
+      "scene_hint": "还书",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "46 special 67 returning",
+      "episode": "p4 The Library",
+      "speaker": "Miss rabbit",
+      "page": 10,
+      "sentence": "Hello Mommy Pig, are you returning these books?",
+      "script_pdf": "p4(full permission).pdf",
+      "image_path": "data/page_images/758f6dd669_p010.png",
+      "contexts": [
+        {
+          "episode": "p4 The Library",
+          "book_no": 4,
+          "speaker": "Miss rabbit",
+          "page": 10,
+          "sentence": "Hello Mommy Pig, are you returning these books?",
+          "script_pdf": "p4(full permission).pdf",
+          "script_pdf_path": "p4(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "654aa5fb6ac909a1",
+      "no": 68,
+      "word": "section",
+      "normalized_word": "section",
+      "question": "section 在这个故事里是什么意思？",
+      "story_answer": "区域；区",
+      "scene_hint": "children section = 儿童区",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "47 compost 68 section n. 部分；阶层；部门",
+      "episode": "p4 The Library",
+      "speaker": "Miss rabbit",
+      "page": 12,
+      "sentence": "Yes, the children section is over here.",
+      "script_pdf": "p4(full permission).pdf",
+      "image_path": "data/page_images/758f6dd669_p012.png",
+      "contexts": [
+        {
+          "episode": "p4 The Library",
+          "book_no": 4,
+          "speaker": "Miss rabbit",
+          "page": 12,
+          "sentence": "Yes, the children section is over here.",
+          "script_pdf": "p4(full permission).pdf",
+          "script_pdf_path": "p4(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "1f79159242e66b4f",
+      "no": 69,
+      "word": "sink",
+      "normalized_word": "sink",
+      "question": "sink 在这个故事里是什么意思？",
+      "story_answer": "水槽；洗手池",
+      "scene_hint": "露营车按钮控制的水槽",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "48 heap 69 sink",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 4,
+      "sentence": "This button works the sink.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p004.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 4,
+          "sentence": "This button works the sink.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "38ed6c077fda05ab",
+      "no": 70,
+      "word": "press",
+      "normalized_word": "press",
+      "question": "press 在这个故事里是什么意思？",
+      "story_answer": "按；按下",
+      "scene_hint": "press the button = 按按钮",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "49 rich 70 press",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 4,
+      "sentence": "Maybe don't press it until we know.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p004.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 4,
+          "sentence": "Maybe don't press it until we know.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Sat Nav",
+          "page": 15,
+          "sentence": "Please press the blue button.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "e942677d5159138d",
+      "no": 71,
+      "word": "strange",
+      "normalized_word": "strange",
+      "question": "strange 在这个故事里是什么意思？",
+      "story_answer": "奇怪的",
+      "scene_hint": "爸爸看地图时觉得奇怪",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "50 wooden adj. 木制的，木质的 71 strange adj. 奇怪的；陌生的",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 6,
+      "sentence": "Oh, that's strange.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p006.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 6,
+          "sentence": "Oh, that's strange.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "df18b093401d8fb2",
+      "no": 72,
+      "word": "future",
+      "normalized_word": "future",
+      "question": "future 在这个故事里是什么意思？",
+      "story_answer": "未来",
+      "scene_hint": "car of the future = 未来汽车",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "51 bottom n. 底部 72 future",
+      "episode": "p5 The Camper Van",
+      "speaker": "Sat Nav",
+      "page": 7,
+      "sentence": "Welcome to the car of the future.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p007.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Sat Nav",
+          "page": 7,
+          "sentence": "Welcome to the car of the future.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        },
+        {
+          "episode": "p6 Camping Holiday",
+          "book_no": 6,
+          "speaker": "Sat Nav",
+          "page": 16,
+          "sentence": "Welcome to the car of the future.",
+          "script_pdf": "p6(full permission).pdf",
+          "script_pdf_path": "p6(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "76a9c3814612b991",
+      "no": 73,
+      "word": "current",
+      "normalized_word": "current",
+      "question": "current 在这个故事里是什么意思？",
+      "story_answer": "当前的；现在的",
+      "scene_hint": "current road = 当前这条路",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "52 earth 73 current adj. 当前的，现在的",
+      "episode": "p5 The Camper Van",
+      "speaker": "Sat Nav",
+      "page": 9,
+      "sentence": "Proceed on the current road in a straight line.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p009.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Sat Nav",
+          "page": 9,
+          "sentence": "Proceed on the current road in a straight line.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    },
+    {
+      "id": "a27e645c93a5d609",
+      "no": 74,
+      "word": "smoothly",
+      "normalized_word": "smoothly",
+      "question": "smoothly 在这个故事里是什么意思？",
+      "story_answer": "平稳地；顺畅地",
+      "scene_hint": "油让发动机顺畅运行",
+      "needs_review": false,
+      "confidence": "checked",
+      "source_vocab_pdf": "p1-p7生词.pdf",
+      "original_fragment": "53 count v. 计算；重要，有价值 74 smoothly",
+      "episode": "p5 The Camper Van",
+      "speaker": "Daddy",
+      "page": 10,
+      "sentence": "Oil helps engines to run smoothly.",
+      "script_pdf": "p5(full permission).pdf",
+      "image_path": "data/page_images/6e46f918d7_p010.png",
+      "contexts": [
+        {
+          "episode": "p5 The Camper Van",
+          "book_no": 5,
+          "speaker": "Daddy",
+          "page": 10,
+          "sentence": "Oil helps engines to run smoothly.",
+          "script_pdf": "p5(full permission).pdf",
+          "script_pdf_path": "p5(full permission).pdf"
+        }
+      ],
+      "guide": [
+        "先让孩子说这个词出现在哪个画面里。",
+        "如果卡住，只给剧情提示，不急着给中文。",
+        "看原句后，只猜目标词，不翻译整句。"
+      ]
+    }
+  ]
+}
