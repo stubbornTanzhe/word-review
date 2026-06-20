@@ -265,8 +265,50 @@ def clean_text(text: str) -> str:
 
 
 def parse_vocab_words(path: Path) -> list[dict[str, Any]]:
-    text = read_pdfplumber_text(path)
     candidates: dict[int, dict[str, Any]] = {}
+    # Baicizhan exports place two independent vocabulary tables side by side.
+    # Plain-text extraction joins the two columns and can assign the wrong meaning.
+    with pdfplumber.open(path) as document:
+        for page in document.pages:
+            for table in page.extract_tables():
+                last_no = [None, None]
+                for row in table:
+                    if not row:
+                        continue
+                    for column, start in enumerate((0, 4)):
+                        cells = list(row[start : start + 3])
+                        if len(cells) < 3:
+                            continue
+                        raw_no, raw_word, raw_meaning = (clean_text(str(cell or "")) for cell in cells)
+                        word = raw_word.strip()
+                        if not re.fullmatch(r"[A-Za-z][A-Za-z'-]{1,30}", word):
+                            continue
+                        try:
+                            no = int(raw_no)
+                            last_no[column] = no
+                        except ValueError:
+                            if last_no[column] is None:
+                                continue
+                            no = last_no[column] + 1
+                            last_no[column] = no
+                        if not (1 <= no <= 500) or word.lower() in {"word", "meaning", "date", "title"}:
+                            continue
+                        meaning = clean_text(raw_meaning)
+                        candidates.setdefault(
+                            no,
+                            {
+                                "no": no,
+                                "word": word,
+                                "source_vocab_pdf": path.name,
+                                "dictionary_meaning": meaning,
+                                "original_fragment": clean_text(f"{no} {word} {meaning}"),
+                            },
+                        )
+
+    if candidates:
+        return [candidates[key] for key in sorted(candidates)]
+
+    text = read_pdfplumber_text(path)
     for match in re.finditer(r"(?<![\w.])(\d{1,3})\s+([A-Za-z][A-Za-z'-]{1,30})(?=\s)", text):
         no = int(match.group(1))
         word = match.group(2).strip()
@@ -283,6 +325,7 @@ def parse_vocab_words(path: Path) -> list[dict[str, Any]]:
                 "no": no,
                 "word": word,
                 "source_vocab_pdf": path.name,
+                "dictionary_meaning": clean_text(text[match.end() : line_end]),
                 "original_fragment": fragment,
             },
         )
@@ -310,25 +353,44 @@ def match_forms(word: str, config: dict[str, Any]) -> list[str]:
     return sorted({form for form in forms if form}, key=len, reverse=True)
 
 
+def context_record(context: ScriptContext, index: int, contexts: list[ScriptContext], pattern: re.Pattern[str]) -> dict[str, Any]:
+    sentence = sentence_containing(context.text, pattern) or context.text
+    nearby = contexts[max(0, index - 2) : index + 3]
+    return {
+        "episode": context.label,
+        "book_no": context.book_no,
+        "speaker": context.speaker,
+        "page": context.page,
+        "sentence": clean_text(sentence),
+        "script_pdf": context.pdf_path.name,
+        "script_pdf_path": str(context.pdf_path.relative_to(WORKSPACE_ROOT)),
+        "context_lines": [
+            {"speaker": line.speaker, "text": line.text}
+            for line in nearby
+            if line.pdf_path == context.pdf_path
+        ],
+    }
+
+
 def find_matching_contexts(word: str, contexts: list[ScriptContext], config: dict[str, Any]) -> list[dict[str, Any]]:
     forms = match_forms(word, config)
     pattern = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(form) for form in forms) + r")(?![A-Za-z])", re.I)
-    matches: list[dict[str, Any]] = []
-    for context in contexts:
-        if not pattern.search(context.text):
-            continue
-        sentence = sentence_containing(context.text, pattern) or context.text
-        matches.append(
-            {
-                "episode": context.label,
-                "book_no": context.book_no,
-                "speaker": context.speaker,
-                "page": context.page,
-                "sentence": clean_text(sentence),
-                "script_pdf": context.pdf_path.name,
-                "script_pdf_path": str(context.pdf_path.relative_to(WORKSPACE_ROOT)),
-            }
-        )
+    matches = [
+        context_record(context, index, contexts, pattern)
+        for index, context in enumerate(contexts)
+        if pattern.search(context.text)
+    ]
+    if matches:
+        return matches
+
+    override = config.get("context_overrides", {}).get(normalize_word(word), {})
+    related_scene = override.get("context_match", "") if isinstance(override, dict) else ""
+    if not related_scene:
+        return matches
+    related_pattern = re.compile(re.escape(str(related_scene)), re.I)
+    for index, context in enumerate(contexts):
+        if related_pattern.search(context.text):
+            return [context_record(context, index, contexts, related_pattern)]
     return matches
 
 
@@ -344,6 +406,11 @@ def choose_primary_context(word: str, contexts: list[dict[str, Any]], config: di
     if not contexts:
         return None
     override = config.get("context_overrides", {}).get(normalize_word(word), {})
+    preferred_context = override.get("context_match", "") if isinstance(override, dict) else ""
+    if preferred_context:
+        for context in contexts:
+            if str(preferred_context).lower() in context["sentence"].lower():
+                return context
     known_hint = override.get("hint", "") if isinstance(override, dict) else ""
     if known_hint:
         hint_tokens = [token.lower() for token in re.findall(r"[A-Za-z]+", known_hint)]
@@ -354,23 +421,57 @@ def choose_primary_context(word: str, contexts: list[dict[str, Any]], config: di
     return contexts[0]
 
 
-def infer_story_answer(word: str, sentence: str, original_fragment: str, config: dict[str, Any]) -> tuple[str, str, bool]:
+def dictionary_answer(meaning: str) -> str:
+    answer = re.sub(r"\b(?:adj|adv|det|n|num|prep|pron|v|vi|vt)\.\s*", "", meaning, flags=re.I)
+    answer = re.sub(r"\[[^\]]+\]", "", answer)
+    return clean_text(answer).strip("；，。 ")
+
+
+def infer_story_answer(word: str, sentence: str, dictionary_meaning: str, config: dict[str, Any]) -> tuple[str, bool]:
     norm = normalize_word(word)
     override = config.get("context_overrides", {}).get(norm)
     if isinstance(override, dict) and override.get("answer"):
-        return str(override["answer"]), str(override.get("hint", "结合故事原句猜意思")), False
+        return str(override["answer"]), False
 
-    for pattern, answer, hint in PHRASE_RULES:
+    for pattern, answer, _hint in PHRASE_RULES:
         if pattern.search(sentence):
-            return answer, hint, False
+            return answer, False
 
-    chinese = "".join(re.findall(r"[\u4e00-\u9fff；，、]+", original_fragment))
-    if chinese:
-        short = chinese.split("；")[0].split("，")[0].split("、")[0]
-        if short:
-            return f"先按词表理解：{short}", "这个词还没有人工确认故事义，先结合原句猜", True
+    fallback = dictionary_answer(dictionary_meaning)
+    if fallback:
+        return fallback, False
 
-    return "待确认：请结合原句猜这个词在故事里的意思", "先看画面和原句，再让孩子大胆猜", True
+    return "请补充这个词在故事里的意思", True
+
+
+def scene_question(word: str, primary: dict[str, Any] | None, config: dict[str, Any]) -> str:
+    override = config.get("context_overrides", {}).get(normalize_word(word), {})
+    custom_question = override.get("question", "") if isinstance(override, dict) else ""
+    question = str(custom_question).strip()
+    if not primary:
+        return question or f"台词本里还没找到 {word}。请在故事里找一找：它出现在哪个画面？"
+
+    support_lines = [
+        f"{line.get('speaker', '')}: {line.get('text', '')}".strip(": ")
+        for line in primary.get("context_lines", [])
+        if clean_text(str(line.get("text", ""))) != primary.get("text", "")
+    ]
+    if not question:
+        speaker = primary.get("speaker") or "角色"
+        question = f"{speaker} 说到 {word} 时，正在描述什么动作、东西或情况？"
+    if not support_lines:
+        return f"想一想：{question}"
+    return f"剧情线索：\n" + "\n".join(support_lines) + f"\n\n想一想：{question}"
+
+
+def is_stale_generated_answer(answer: Any) -> bool:
+    text = clean_text(str(answer or ""))
+    return text in {"", "卡片", "请补充这个词在故事里的意思"} or text.startswith(("待确认：", "先按词表理解："))
+
+
+def is_user_question_hint(hint: Any) -> bool:
+    text = clean_text(str(hint or ""))
+    return "?" in text or "？" in text
 
 
 def item_id_for(word: str, primary: dict[str, Any] | None, vocab_pdf: str, no: int) -> str:
@@ -385,6 +486,46 @@ def item_id_for(word: str, primary: dict[str, Any] | None, vocab_pdf: str, no: i
         ]
     )
     return sha1_text(key)[:16]
+
+
+def review_key_for(word: str, primary: dict[str, Any] | None) -> str:
+    if primary:
+        return "|".join(
+            [
+                normalize_word(word),
+                primary.get("episode", ""),
+                primary.get("sentence", ""),
+            ]
+        )
+    return "|".join([normalize_word(word), "NO_CONTEXT"])
+
+
+def review_key_for_item(item: dict[str, Any]) -> str:
+    if item.get("sentence"):
+        return "|".join(
+            [
+                normalize_word(str(item.get("word", ""))),
+                str(item.get("episode", "")),
+                str(item.get("sentence", "")),
+            ]
+        )
+    return "|".join([normalize_word(str(item.get("word", ""))), "NO_CONTEXT"])
+
+
+def merge_source_info(item: dict[str, Any], vocab_pdf: Path, vocab: dict[str, Any]) -> None:
+    source_name = vocab_pdf.name
+    sources = item.setdefault("source_vocab_pdfs", [])
+    if item.get("source_vocab_pdf") and item["source_vocab_pdf"] not in sources:
+        sources.append(item["source_vocab_pdf"])
+    if source_name not in sources:
+        sources.append(source_name)
+
+    fragments = item.setdefault("original_fragments", [])
+    if item.get("original_fragment") and item["original_fragment"] not in fragments:
+        fragments.append(item["original_fragment"])
+    fragment = vocab.get("original_fragment")
+    if fragment and fragment not in fragments:
+        fragments.append(fragment)
 
 
 def render_page_image(pdf_path: Path, page_no: int) -> str | None:
@@ -438,8 +579,8 @@ def manual_item_from_payload(payload: dict[str, Any]) -> dict[str, Any]:
         "word": word,
         "normalized_word": normalize_word(word),
         "question": f"{word} 在这个故事里是什么意思？",
-        "story_answer": answer or "待确认：请结合原句猜这个词在故事里的意思",
-        "scene_hint": hint or "先看画面和原句，再让孩子大胆猜",
+        "story_answer": answer or "请补充这个词在故事里的意思",
+        "scene_hint": hint or "请补充剧情线索和推理问题",
         "needs_review": not bool(answer and hint),
         "confidence": "manual",
         "source_vocab_pdf": "manual",
@@ -483,6 +624,16 @@ def create_manual_item(payload: dict[str, Any]) -> dict[str, Any]:
 def scan_workspace() -> dict[str, Any]:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     existing_items = load_existing_items()
+    existing_review_keys = {review_key_for_item(item): item for item in existing_items.values()}
+    existing_source_keys = {
+        (normalize_word(str(item.get("word", ""))), str(item.get("source_vocab_pdf", "")), item.get("no")): item
+        for item in existing_items.values()
+        if item.get("source_vocab_pdf") and item.get("no")
+    }
+    existing_number_keys: dict[tuple[str, Any], list[dict[str, Any]]] = {}
+    for item in existing_items.values():
+        if item.get("no"):
+            existing_number_keys.setdefault((normalize_word(str(item.get("word", ""))), item["no"]), []).append(item)
     config = load_config()
 
     pdfs = [
@@ -504,18 +655,28 @@ def scan_workspace() -> dict[str, Any]:
             vocab_files.append(path)
 
     items: list[dict[str, Any]] = []
-    seen_ids: set[str] = set()
+    seen_review_keys: dict[str, dict[str, Any]] = {}
     for vocab_pdf in sorted(vocab_files, key=lambda p: p.name.lower()):
         for vocab in parse_vocab_words(vocab_pdf):
             word = vocab["word"]
             contexts = find_matching_contexts(word, script_contexts, config)
             primary = choose_primary_context(word, contexts, config)
             sentence = primary["sentence"] if primary else ""
-            story_answer, scene_hint, needs_review = infer_story_answer(word, sentence, vocab["original_fragment"], config)
-            item_id = item_id_for(word, primary, vocab_pdf.name, vocab["no"])
-            if item_id in seen_ids:
+            story_answer, needs_review = infer_story_answer(word, sentence, vocab.get("dictionary_meaning", ""), config)
+            scene_hint = scene_question(word, primary, config)
+            review_key = review_key_for(word, primary)
+            duplicate = seen_review_keys.get(review_key)
+            if duplicate:
+                merge_source_info(duplicate, vocab_pdf, vocab)
                 continue
-            seen_ids.add(item_id)
+
+            number_matches = existing_number_keys.get((normalize_word(word), vocab["no"]), [])
+            existing_item = (
+                existing_review_keys.get(review_key)
+                or existing_source_keys.get((normalize_word(word), vocab_pdf.name, vocab["no"]))
+                or (number_matches[0] if len(number_matches) == 1 else None)
+            )
+            item_id = existing_item.get("id") if existing_item else item_id_for(word, primary, vocab_pdf.name, vocab["no"])
 
             image_path = None
             if primary:
@@ -531,8 +692,10 @@ def scan_workspace() -> dict[str, Any]:
                 "scene_hint": scene_hint,
                 "needs_review": needs_review,
                 "confidence": "needs_check" if needs_review else "checked",
-                "source_vocab_pdf": vocab_pdf.name,
+                "source_vocab_pdf": existing_item.get("source_vocab_pdf", vocab_pdf.name) if existing_item else vocab_pdf.name,
+                "source_vocab_pdfs": [existing_item.get("source_vocab_pdf", vocab_pdf.name)] if existing_item else [vocab_pdf.name],
                 "original_fragment": vocab["original_fragment"],
+                "original_fragments": [vocab["original_fragment"]],
                 "episode": primary["episode"] if primary else "未匹配到台词",
                 "speaker": primary["speaker"] if primary else "",
                 "page": primary["page"] if primary else None,
@@ -540,6 +703,7 @@ def scan_workspace() -> dict[str, Any]:
                 "script_pdf": primary["script_pdf"] if primary else "",
                 "image_path": image_path,
                 "contexts": contexts[:5],
+                "context_lines": primary.get("context_lines", []) if primary else [],
                 "guide": [
                     "先让孩子说这个词出现在哪个画面里。",
                     "如果卡住，只给剧情提示，不急着给中文。",
@@ -549,11 +713,19 @@ def scan_workspace() -> dict[str, Any]:
 
             old = existing_items.get(item_id)
             if old and old.get("user_edited"):
-                for key in ("story_answer", "scene_hint", "needs_review", "confidence", "guide"):
+                if not is_stale_generated_answer(old.get("story_answer")):
+                    for key in ("story_answer", "needs_review", "confidence"):
+                        if key in old:
+                            item[key] = old[key]
+                if is_user_question_hint(old.get("scene_hint")):
+                    item["scene_hint"] = old["scene_hint"]
+                for key in ("guide",):
                     if key in old:
                         item[key] = old[key]
                 item["user_edited"] = True
+            merge_source_info(item, vocab_pdf, vocab)
             items.append(item)
+            seen_review_keys[review_key] = item
 
     manual_items = load_manual_items()
     items.extend(manual_items)

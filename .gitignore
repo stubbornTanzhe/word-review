@@ -1,0 +1,17 @@
+# Local learning materials. Do not commit copyrighted PDFs by default.
+*.pdf
+
+# Generated app data.
+review_system/data/
+review_system/__pycache__/
+**/__pycache__/
+
+# Local project-specific overrides. Commit the example instead.
+review_system/config/project_config.json
+*_story_vocab_context.md
+
+# Local runtime noise.
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

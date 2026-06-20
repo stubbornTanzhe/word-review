@@ -138,7 +138,9 @@
     },
     "program": {
       "answer": "电视节目",
-      "hint": "nature program = 自然节目"
+      "hint": "important TV programs",
+      "context_match": "important TV programs",
+      "question": "下雨天，爸爸说可以看一种重要的电视内容。program 在这里是指什么类型的东西？"
     },
     "toasting": {
       "answer": "词表疑似写错；故事里是 tasting，意思是品尝",
@@ -311,6 +313,176 @@
     "smoothly": {
       "answer": "平稳地；顺畅地",
       "hint": "油让发动机顺畅运行"
+    },
+    "bouncy": {
+      "answer": "有弹性的；会弹来弹去的",
+      "question": "乔治和理查德把佩奇的房子弄倒了，佩奇请他们别再玩这种东西。她担心这种东西会有什么特点？"
+    },
+    "jungle": {
+      "answer": "丛林",
+      "question": "理查德用玩具树搭出一个地方，乔治又用积木做河。这个地方会是什么样？"
+    },
+    "knocked": {
+      "answer": "撞倒；碰倒",
+      "question": "佩奇说自己的房子 down 了。乔治和理查德刚才对房子做了什么？"
+    },
+    "leave": {
+      "answer": "不管它了；随它去",
+      "question": "房间太吵了，佩奇不想再管这个游戏。她说这句话时，想表达自己会怎么做？"
+    },
+    "wear": {
+      "answer": "穿；戴",
+      "question": "爸爸的球衣被洗成粉色后，他说自己不能这样做。这里是要把衣服怎样？"
+    },
+    "costume": {
+      "answer": "戏服；装扮服",
+      "question": "苏西准备来佩奇家玩医生游戏，想带一身护士装。costume 指的是哪一类东西？"
+    },
+    "sick": {
+      "answer": "生病的；不舒服的",
+      "question": "医生佩奇发现恐龙颜色不对，还让它去睡觉。她觉得恐龙处于什么状态？"
+    },
+    "agree": {
+      "answer": "同意；赞成",
+      "question": "护士苏西听了医生佩奇的判断后，觉得恐龙也该去睡觉。她和佩奇的看法一样吗？"
+    },
+    "railway": {
+      "answer": "铁路",
+      "question": "卧室先变成医院，乔治又发出 choo choo 的声音。现在这个游戏场景和什么交通设施有关？"
+    },
+    "station": {
+      "answer": "车站",
+      "question": "乔治模仿火车声音后，旁白说卧室变成了火车会停靠的地方。那是什么地方？"
+    },
+    "story": {
+      "answer": "故事",
+      "question": "睡前，佩奇请妈妈读一本 Red Monkey book。她想让妈妈讲什么？"
+    },
+    "further": {
+      "answer": "更远地",
+      "context_match": "further they run",
+      "question": "筹到的钱越多，参加跑步的人就跑得越远。further 在这里是在比较跑的距离怎样变化？"
+    },
+    "hardly": {
+      "answer": "几乎不；几乎不能",
+      "question": "佩奇觉得爸爸几乎跑不动，爸爸却不服气。hardly 是在强调他跑得多，还是跑得很少？"
+    },
+    "nosense": {
+      "answer": "胡说；没有道理",
+      "context_match": "Nonsense!",
+      "question": "爸爸听到佩奇说他跑不了，马上很有把握地反驳。他对佩奇那句话抱着什么态度？"
+    },
+    "excellent": {
+      "answer": "太好了；非常好",
+      "question": "大家愿意捐钱看爸爸跑步，老师马上高兴地回应。她是在给这件事怎样的评价？"
+    },
+    "already": {
+      "answer": "已经",
+      "question": "妈妈提醒爸爸，他不是刚吃第一份意大利面，而是先前已经吃了好几份。这个词在说明什么时间关系？"
+    },
+    "delicious": {
+      "answer": "美味的；好吃的",
+      "context_match": "Is there any more spaghetti",
+      "question": "爸爸吃完意大利面还想再来一份。他觉得这顿饭的味道怎么样？"
+    },
+    "energy": {
+      "answer": "精力；能量",
+      "question": "爸爸想参加跑步活动，说吃东西能给他某种让人活动起来的东西。那是什么？"
+    },
+    "chart": {
+      "answer": "图表",
+      "question": "老师要让大家看清爸爸要跑多远，于是拿出一张用来显示距离的东西。chart 是用来做什么的？"
+    },
+    "relaxing": {
+      "answer": "令人放松的",
+      "question": "老师说这种筹钱方式让人感觉很轻松，不是紧张。这个词描述的是什么感觉？"
+    },
+    "reached": {
+      "answer": "到达",
+      "context_match": "reached the supermarket",
+      "question": "旁白说爸爸跑到了超市，接下来他非常口渴。这个词说明他和超市之间发生了什么？"
+    },
+    "through": {
+      "answer": "通过；从……中",
+      "question": "爷爷让大家用望远镜看，佩奇就看见了爸爸。眼睛是从什么东西里面往外看的？"
+    },
+    "pest": {
+      "answer": "害虫；讨厌的小东西",
+      "question": "爸爸正吃冰棒，一只黄蜂想来分一口，他连忙赶它走。这个词是在叫这只黄蜂什么？"
+    },
+    "extra": {
+      "answer": "额外的；多出来的",
+      "question": "爸爸原本跑步筹钱，后来又多跑了一些，让学校有了足够的钱。extra running 比原计划多了还是少了？"
+    },
+    "machine": {
+      "answer": "机器；这里指洗衣机",
+      "question": "衣服被放进去，接着热水灌满，整间房都在晃。这是在说哪一种家用设备？"
+    },
+    "switch": {
+      "answer": "打开；启动（开关）",
+      "question": "衣服放好后，妈妈做了一个动作，洗衣机马上开始进水。她是在对机器做什么？"
+    },
+    "soapy": {
+      "answer": "有肥皂的；滑溜溜的",
+      "context_match": "hot, slippery water",
+      "question": "洗衣服时，机器里装着热水，衣服会变得滑滑的。这个词会用来形容那种水或泡沫是什么感觉？"
+    },
+    "moment": {
+      "answer": "一会儿；片刻",
+      "question": "爸爸的朋友在等他，妈妈说他马上就会来。大家要等很久，还是只等一下？"
+    },
+    "especially": {
+      "answer": "尤其；特别是",
+      "question": "大家都喜欢踢足球，不过在泥地里踢时好像更喜欢。这个词是在挑出哪一种特别的情况？"
+    },
+    "trip": {
+      "answer": "旅行；出游",
+      "question": "爷爷带佩奇和乔治坐船出去玩，波莉也一起去。这是在进行哪一种活动？"
+    },
+    "mobile": {
+      "answer": "手机；移动电话",
+      "question": "奶奶叮嘱爷爷别把一种随身通讯工具掉进水里。那是什么东西？"
+    },
+    "switched": {
+      "answer": "被打开了；接通了",
+      "question": "奶奶想确认爷爷的手机现在能不能用，于是问它是不是 on。这个词说明设备处于什么状态？"
+    },
+    "flag": {
+      "answer": "旗子",
+      "question": "在船上，船长让乔治把一个东西升起来。这个会飘在船上的东西是什么？"
+    },
+    "rusty": {
+      "answer": "生锈的",
+      "question": "两位爷爷互相取笑对方的旧船，一条船需要清理，还担心能不能继续浮着。这个词在形容船哪里出了问题？"
+    },
+    "copies": {
+      "answer": "模仿；照着重复",
+      "question": "波莉鹦鹉听到大家说“Aye, aye, Captain”后，也说了一模一样的话。它是在做什么？"
+    },
+    "raise": {
+      "answer": "升起；举起",
+      "question": "船长让乔治把旗子从低处弄到高处。这个动作的方向是怎样的？"
+    },
+    "bossy": {
+      "answer": "爱发号施令的；爱指挥人的",
+      "question": "佩奇当船长后，一直让大家按她的话做，还叫大家跳上跳下。旁白觉得她说话做事是什么样？"
+    },
+    "perhaps": {
+      "answer": "也许；可能",
+      "context_match": "should be the captain again",
+      "question": "爷爷担心佩奇开船会撞上东西，所以提出自己也许该再当船长。他是在百分之百确定，还是在提出一种可能？"
+    },
+    "steering": {
+      "answer": "掌舵；控制方向",
+      "question": "爷爷说开船不容易，后来船真的撞上了小岛。他说的那项控制船往哪儿走的本领是什么？"
+    },
+    "island": {
+      "answer": "小岛",
+      "question": "船撞到河里一块四周被水围着的小陆地，大家被困住了。那是什么地方？"
+    },
+    "message": {
+      "answer": "消息；口信",
+      "question": "爷爷的手机掉进水里后，大家让会飞的波莉去找奶奶。他们想请波莉带去什么？"
     }
   },
   "notes": [
@@ -320,6 +492,9 @@
   "word_aliases": {
     "toasting": [
       "tasting"
+    ],
+    "nosense": [
+      "nonsense"
     ]
   }
 }

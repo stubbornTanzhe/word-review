@@ -18,11 +18,41 @@ if not exist "%PY%" (
 
 "%PY%" --version >nul 2>nul
 if errorlevel 1 (
-  echo Cannot find Python.
-  echo Tried bundled Python and system python.
+  set "PY=py"
+  "%PY%" --version >nul 2>nul
+  if errorlevel 1 (
+    echo Cannot find Python.
+    echo Tried bundled Python, python, and py.
+    echo.
+    pause
+    exit /b 1
+  )
+)
+
+"%PY%" -c "import fitz,pdfplumber,pypdf" >nul 2>nul
+if errorlevel 1 (
+  echo First-time setup: installing required components...
   echo.
-  pause
-  exit /b 1
+  "%PY%" -m pip --version >nul 2>nul
+  if errorlevel 1 (
+    echo Python is installed, but pip is unavailable.
+    echo Please reinstall Python from https://www.python.org/downloads/
+    echo and select "Add python.exe to PATH" during installation.
+    echo.
+    pause
+    exit /b 1
+  )
+  "%PY%" -m pip install --user --disable-pip-version-check -r "%ROOT%requirements.txt"
+  if errorlevel 1 (
+    echo.
+    echo Installation failed. Check the internet connection, then run this file again.
+    echo.
+    pause
+    exit /b 1
+  )
+  echo.
+  echo Setup complete.
+  echo.
 )
 
 echo Starting Story Vocabulary Review...

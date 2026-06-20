@@ -407,6 +407,7 @@ h1 {
   border-radius: 8px;
   background: var(--wash);
   line-height: 1.6;
+  white-space: pre-line;
 }
 
 .answer-box {

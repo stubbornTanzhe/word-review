@@ -192,15 +192,15 @@ function renderCurrent() {
     ? `${item.word} 再猜一次：它在这个故事里是什么意思？`
     : item.question || `${item.word} 在这个故事里是什么意思？`;
   $("itemNo").textContent = `No. ${item.no || "-"}`;
-  $("confidenceChip").textContent = isRetry ? "再来一次" : item.needs_review ? "待确认" : "已校对";
+  $("confidenceChip").textContent = isRetry ? "再来一次" : item.needs_review ? "待补充" : "已校对";
   $("episodeText").textContent = item.episode || "-";
   $("speakerText").textContent = item.speaker || "-";
   $("pageText").textContent = item.page ? `第 ${item.page} 页` : "-";
-  $("hintBox").textContent = item.scene_hint || "先看画面，再从原句里猜。";
+  $("hintBox").textContent = item.scene_hint || `想一想：${item.word} 在这段剧情里是在说什么？`;
   $("sentenceBox").textContent = item.sentence
     ? `${item.speaker ? item.speaker + ": " : ""}${item.sentence}`
     : "没有匹配到原句。";
-  $("answerText").textContent = item.story_answer || "待确认";
+  $("answerText").textContent = item.story_answer || "待补充";
   $("guideText").textContent = (item.guide && item.guide[2]) || "只猜目标词，不翻译整句。";
   setImage(item.image_path);
   updateVoiceButtons();
@@ -244,9 +244,9 @@ function renderBank() {
     card.innerHTML = `
       <header>
         <strong>${escapeHtml(item.word)}</strong>
-        <small>${escapeHtml(item.needs_review ? "待确认" : "已校对")}</small>
+        <small>${escapeHtml(item.needs_review ? "待补充" : "已校对")}</small>
       </header>
-      <p>${escapeHtml(item.story_answer || "待确认")}</p>
+      <p>${escapeHtml(item.story_answer || "待补充")}</p>
       <small>${escapeHtml(shortEpisode(item.episode))} · 下次 ${escapeHtml(due)}</small>
     `;
     card.addEventListener("click", () => practiceSingle(item));

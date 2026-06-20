@@ -8,7 +8,8 @@
   "context_overrides": {
     "example": {
       "answer": "故事里的中文意思",
-      "hint": "给孩子的剧情提示"
+      "question": "根据剧情给孩子的推理问题，不直接写出词义",
+      "context_match": "可选：用来选择或关联台词的英文短语"
     }
   },
   "word_aliases": {
@@ -16,7 +17,7 @@
   },
   "notes": [
     "Copy this file to project_config.json and adjust it for your own materials.",
-    "context_overrides are optional, but useful when a dictionary meaning differs from the story meaning."
+    "context_overrides are optional, but useful when a dictionary meaning differs from the story meaning.",
+    "context_match can also connect a word to a related scene when the script PDF omits the exact spelling."
   ]
 }
-
