@@ -3,6 +3,7 @@
 
 # Generated app data.
 server/data/
+review_system/
 server/__pycache__/
 **/__pycache__/
 

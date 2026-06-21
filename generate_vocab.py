@@ -10,9 +10,10 @@ from pypdf import PdfReader
 
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent
-SCRIPT_PDFS = sorted(WORKSPACE_ROOT.glob("p*.pdf"))
-OUTPUT_JSON = WORKSPACE_ROOT / "review_system" / "data" / "candidate_vocab.json"
-OUTPUT_PDF = WORKSPACE_ROOT / "vocab_auto_generated.pdf"
+PDF_DIR = WORKSPACE_ROOT / "data" / "pdfs"
+SCRIPT_PDFS = sorted(PDF_DIR.glob("p*.pdf"))
+OUTPUT_JSON = WORKSPACE_ROOT / "server" / "data" / "candidate_vocab.json"
+OUTPUT_PDF = PDF_DIR / "vocab_auto_generated.pdf"
 
 # Basic English stopwords plus common Peppa Pig names/noise.
 STOPWORDS = {
