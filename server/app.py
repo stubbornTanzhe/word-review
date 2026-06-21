@@ -24,7 +24,8 @@ from importer import (
 )
 
 
-STATIC_DIR = APP_DIR / "static"
+PROJECT_ROOT = APP_DIR.parent
+STATIC_DIR = PROJECT_ROOT / "clients" / "webui"
 PROGRESS_PATH = DATA_DIR / "progress.json"
 EBBINGHAUS_INTERVALS = [1, 2, 4, 7, 15, 30, 60, 90]
 

@@ -12,7 +12,7 @@
 - 读音：使用浏览器自带英文语音播放单词和原句。
 - 间隔复习：按温和版记忆曲线安排下次复习。
 - 错词复盘：点“不会”的卡会在本轮最后再出现一次。
-- 本地保存：进度保存在 `review_system/data/progress.json`。
+- 本地保存：进度保存在 `server/data/progress.json`。
 
 ## 新手先看这里（Windows）
 
@@ -22,7 +22,7 @@
 
 1. 下载项目的 ZIP 压缩包，右键选择“全部解压缩”。不要直接在压缩包里运行。
 2. 安装 [Python 3.10 或更新版本](https://www.python.org/downloads/)。在安装程序的第一个页面勾选 `Add python.exe to PATH`，再点安装。
-3. 打开解压后的项目文件夹，双击 `start_review_system.bat`。文件类型应是“Windows 批处理文件”，不是 `app.py`、PDF 或 `start_review_system.ps1`。
+3. 打开解压后的项目文件夹，双击 `start_review_system.bat`。文件类型应是“Windows 批处理文件”，不是 `app.py`、PDF 或 `server/start_review_system.ps1`。
 4. 第一次会出现一个黑色启动窗口并自动安装所需组件，请等待它完成。浏览器随后会自动打开复习系统。
 
 首次安装需要联网；之后日常使用不需要联网。黑色启动窗口在使用期间必须保持打开，关闭它就会停止系统。
@@ -43,12 +43,12 @@ http://127.0.0.1:8765
 
 ```bash
 python3 -m pip install --user -r requirements.txt
-python3 review_system/app.py --open
+python3 server/app.py --open
 ```
 
 ## 准备材料
 
-把材料放到与 `start_review_system.bat` 同一个文件夹，不要放进 `review_system` 文件夹：
+把材料放到 `data/pdfs/` 文件夹（与 `start_review_system.bat` 同一个项目根下），不要放进 `server/` 文件夹：
 
 - 台词本 PDF：最好包含类似 `Speaker: sentence` 的英文台词。
 - 生词 PDF：支持百词斩导出的 `Classic Vocabulary List / Word Meaning` 类表格。
@@ -75,7 +75,7 @@ PDF 必须能选中、复制出文字；纯扫描图片型 PDF 目前不会自�
 项目专用信息放在：
 
 ```text
-review_system/config/project_config.json
+server/config/project_config.json
 ```
 
 可配置内容：
@@ -87,7 +87,7 @@ review_system/config/project_config.json
 开源或迁移到新材料时，可参考：
 
 ```text
-review_system/config/project_config.example.json
+server/config/project_config.example.json
 ```
 
 建议提交 `project_config.example.json`，不要提交自己的 `project_config.json`，因为里面可能包含具体读物、课程或孩子的学习数据。
@@ -104,7 +104,7 @@ review_system/config/project_config.example.json
 
 ## 换电脑与备份
 
-换电脑前，先关闭黑色启动窗口，再备份 `review_system/data/progress.json`。手动录入过词卡时，也备份 `review_system/data/manual_items.json`。新电脑按上面的四步启动成功后，把这两个文件放回相同位置即可继续原来的复习进度。
+换电脑前，先关闭黑色启动窗口，再备份 `server/data/progress.json`。手动录入过词卡时，也备份 `server/data/manual_items.json`。新电脑按上面的四步启动成功后，把这两个文件放回相同位置即可继续原来的复习进度。
 
 系统只监听本机 `127.0.0.1`，不会把 PDF、词卡或复习记录上传到互联网。
 
@@ -113,12 +113,13 @@ review_system/config/project_config.example.json
 `.gitignore` 已默认排除：
 
 - `*.pdf`
-- `review_system/data/`
+- `server/data/`
 - `__pycache__/`
 
 原因是 PDF 通常有版权，`data/` 是本地生成的图片、词卡和个人复习进度。
 
 ## 文档
 
-- [系统说明](review_system/README.md)
+- [系统说明](server/README.md)
+- [Android 平板客户端实现计划](docs/superpowers/plans/2026-06-21-android-pad-client.md)
 - [通用性 Review](docs/GENERALITY_REVIEW.md)

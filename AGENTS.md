@@ -13,7 +13,7 @@
 - **后端**：一个纯 Python 实现的本地 HTTP 服务器，使用标准库 `http.server`。
 - **前端**：无框架的静态页面（HTML / CSS / JavaScript），使用浏览器自带英文语音合成（Web Speech API）播放单词与原句。
 - **PDF 处理**：使用 `pypdf`、`pdfplumber`、`PyMuPDF` 提取文本、表格和页面截图。
-- **数据存储**：全部以 JSON 文件保存在 `review_system/data/`，不上传网络。
+- **数据存储**：全部以 JSON 文件保存在 `server/data/`，不上传网络。
 
 项目最初为亲子英语阅读场景制作，但已尽量通用化：换材料时通常只需替换 PDF 与配置文件，无需修改 Python 代码。
 
@@ -26,7 +26,9 @@
 ├── README.md                         # 面向用户的完整使用说明（中文）
 ├── requirements.txt                  # Python 依赖
 ├── start_review_system.bat           # Windows 双击启动脚本
-├── review_system/
+├── data/
+│   └── pdfs/                         # 用户提供的台词本 / 生词表 PDF（已 gitignore）
+├── server/                           # Python HTTP 服务 + PDF 扫描 + 复习调度
 │   ├── README.md                     # 系统功能说明
 │   ├── start_review_system.ps1       # PowerShell 启动脚本
 │   ├── app.py                        # HTTP 服务与复习调度核心
@@ -39,18 +41,22 @@
 │   │   ├── progress.json             # 每张卡的复习进度
 │   │   ├── manual_items.json         # 手动录入的词卡
 │   │   └── page_images/              # 从台词本 PDF 截取的页面图
-│   └── static/
-│       ├── index.html                # 单页应用入口
-│       ├── app.js                    # 前端交互与 API 调用
-│       └── styles.css                # 样式
-└── *.pdf                             # 用户自行放置的台词本/生词表（已 gitignore）
+│   └── tests/                        # pytest 测试
+├── clients/
+│   ├── webui/                        # 浏览器端单页应用（被 server 静态服务）
+│   │   ├── index.html
+│   │   ├── app.js
+│   │   └── styles.css
+│   └── android/                      # Android 平板原生客户端（Kotlin + Compose）
+└── docs/                             # 计划、设计、复盘文档
 ```
 
 **关键说明**：
 
-- 没有 `pyproject.toml`、`setup.py`、`package.json`、`Cargo.toml` 等构建配置文件。
-- 没有虚拟环境或打包产物，直接运行源码。
-- `review_system/config/project_config.json` 与 `review_system/data/` 已加入 `.gitignore`，不应提交；提交 `project_config.example.json` 作为模板。
+- 没有 `pyproject.toml`、`setup.py` 等顶层构建配置；Python 部分直接运行源码。
+- Android 子工程在 `clients/android/` 自带 Gradle 配置。
+- `server/config/project_config.json` 与 `server/data/` 已加入 `.gitignore`，不应提交；提交 `project_config.example.json` 作为模板。
+- 服务同时为浏览器端 `clients/webui/` 和 Android 客户端提供 HTTP API；PDF 与页面图通过 `/data/...` 路径服务。
 
 ---
 
@@ -91,7 +97,7 @@ Windows：双击 `start_review_system.bat`。
 macOS / Linux：
 
 ```bash
-python3 review_system/app.py --open
+python3 server/app.py --open
 ```
 
 ### 命令行参数
@@ -115,11 +121,12 @@ http://127.0.0.1:8765
 
 ## 代码组织与主要模块
 
-### `review_system/app.py`
+### `server/app.py`
 
 HTTP 服务入口，同时负责复习进度调度：
 
 - `ReviewHandler`：处理 `GET` / `POST` 请求，提供静态文件、JSON API。
+- 静态文件根目录 `STATIC_DIR` 指向项目根下的 `clients/webui/`，所以浏览器端 SPA 与 Python 服务分目录存放但由同一个 server 提供。
 - API 路由：
   - `GET /api/state`：全部词卡与统计
   - `GET /api/session`：今日到期队列（默认 limit=12）
@@ -135,11 +142,11 @@ HTTP 服务入口，同时负责复习进度调度：
   - `easy`：步进 +2
 - 静态文件与 `data/` 文件通过前缀路由提供，使用 `path.resolve()` 做基础目录检查。
 
-### `review_system/importer.py`
+### `server/importer.py`
 
 PDF 扫描与词卡生成：
 
-- `scan_workspace()`：递归扫描项目根目录下除 `review_system` 与 `tmp` 外的所有 PDF，分类为 `script` 或 `vocab`，生成 `items.json`。
+- `scan_workspace()`：递归扫描项目根目录下除 `server`、`clients`、`tmp` 外的所有 PDF（默认放在 `data/pdfs/`），分类为 `script` 或 `vocab`，生成 `items.json`。
 - `classify_pdf()`：根据文件名、关键词与文本特征判断 PDF 类型。
 - `parse_script_contexts()`：解析 `Speaker: sentence` 格式的台词本。
 - `parse_vocab_words()`：优先使用 `pdfplumber` 表格提取百词斩式词表；失败则回退正则。
@@ -148,7 +155,7 @@ PDF 扫描与词卡生成：
 - `render_page_image()`：使用 PyMuPDF 截取对应 PDF 页面。
 - `create_manual_item()`：处理手动录入。
 
-### `review_system/static/`
+### `clients/webui/`
 
 - `index.html`：单页布局，包含复习视图与词库视图。
 - `app.js`：
@@ -157,13 +164,19 @@ PDF 扫描与词卡生成：
   - 使用 `speechSynthesis` 播放英文
 - `styles.css`：响应式样式，支持移动端。
 
+### `clients/android/`
+
+- Kotlin + Jetpack Compose 实现的平板原生客户端。
+- 通过 HTTP 调用同一个 `server/` 提供的 API；不直接读本地 JSON。
+- 详见 `docs/superpowers/plans/2026-06-21-android-pad-client.md`。
+
 ---
 
 ## 配置文件
 
-项目专用配置：`review_system/config/project_config.json`（不存在时会回退到示例默认值）。
+项目专用配置：`server/config/project_config.json`（不存在时会回退到示例默认值）。
 
-示例文件：`review_system/config/project_config.example.json`。
+示例文件：`server/config/project_config.example.json`。
 
 可配置字段：
 
@@ -182,7 +195,7 @@ PDF 扫描与词卡生成：
 
 ## 数据文件
 
-运行时生成，全部位于 `review_system/data/`，不应提交。
+运行时生成，全部位于 `server/data/`，不应提交。
 
 - `items.json`：当前生成的全部词卡，包含 `version`、`generated_at`、`stats`、`items`。
   - 单张词卡字段：`id`、`no`、`word`、`normalized_word`、`question`、`story_answer`、`scene_hint`、`episode`、`speaker`、`page`、`sentence`、`script_pdf`、`image_path`、`source_vocab_pdf`、`source_vocab_pdfs`、`original_fragment`、`original_fragments`、`contexts`、`guide`、`needs_review`、`confidence`、`manual`、`user_edited` 等。
@@ -210,7 +223,7 @@ PDF 扫描与词卡生成：
 - 当前仓库**没有测试框架**（无 `pytest`、`unittest` 测试文件）。
 - 验证方式以手动运行为主：
   1. 安装依赖。
-  2. 启动 `python3 review_system/app.py --open`。
+  2. 启动 `python3 server/app.py --open`。
   3. 在网页中点击“扫描材料”，检查日志与 `/api/state` 返回的统计。
   4. 抽查词库中的卡片，确认 `story_answer`、`scene_hint`、`image_path`、`sentence` 等字段是否正确。
   5. 点“不会/有点会/会了/太简单”后检查 `progress.json` 是否按预期更新。
@@ -221,9 +234,9 @@ PDF 扫描与词卡生成：
 
 - 本项目设计为**本地单机运行**，默认只监听 `127.0.0.1`，不对外暴露。
 - 没有 Docker、CI/CD、打包或线上部署流程。
-- Windows 用户通过 `start_review_system.bat` 启动；macOS / Linux 用户直接运行 `python3 review_system/app.py --open`。
+- Windows 用户通过 `start_review_system.bat` 启动；macOS / Linux 用户直接运行 `python3 server/app.py --open`。
 - 发布/迁移时：
-  - 备份 `review_system/data/progress.json` 与 `review_system/data/manual_items.json`。
+  - 备份 `server/data/progress.json` 与 `server/data/manual_items.json`。
   - 不要提交 PDF、数据目录、本地配置文件。
 
 ---
@@ -232,8 +245,8 @@ PDF 扫描与词卡生成：
 
 - 服务默认绑定 `127.0.0.1`，不监听公网，PDF 与学习数据不会上传。
 - 没有身份验证或授权机制，不要在公共网络中修改绑定地址为 `0.0.0.0`。
-- 静态文件路由通过 `/static/` 与 `/data/` 前缀服务，使用 `Path.resolve()` 检查越界访问；但仍应避免将敏感文件放入 `review_system/data/`。
-- `.gitignore` 已排除 `*.pdf`、`review_system/data/`、`review_system/config/project_config.json` 等，提交前请确认没有误把版权材料或隐私数据加入版本控制。
+- 静态文件路由通过 `/static/` 与 `/data/` 前缀服务，使用 `Path.resolve()` 检查越界访问；但仍应避免将敏感文件放入 `server/data/`。
+- `.gitignore` 已排除 `*.pdf`、`server/data/`、`server/config/project_config.json` 等，提交前请确认没有误把版权材料或隐私数据加入版本控制。
 - 依赖中的 PDF 库会解析用户提供的本地 PDF，请确保 PDF 来源可信。
 
 ---
@@ -242,11 +255,11 @@ PDF 扫描与词卡生成：
 
 | 需求 | 对应文件 |
 |---|---|
-| 改复习算法/调度/接口 | `review_system/app.py` |
-| 改 PDF 扫描/匹配/词卡生成 | `review_system/importer.py` |
-| 改前端交互/语音/样式 | `review_system/static/app.js`、`styles.css`、`index.html` |
-| 增加新材料标题或校准词义 | `review_system/config/project_config.json`（先复制示例） |
-| 改启动命令/脚本 | `start_review_system.bat`、`review_system/start_review_system.ps1` |
+| 改复习算法/调度/接口 | `server/app.py` |
+| 改 PDF 扫描/匹配/词卡生成 | `server/importer.py` |
+| 改前端交互/语音/样式 | `clients/webui/app.js`、`styles.css`、`index.html` |
+| 增加新材料标题或校准词义 | `server/config/project_config.json`（先复制示例） |
+| 改启动命令/脚本 | `start_review_system.bat`、`server/start_review_system.ps1` |
 
 ---
 

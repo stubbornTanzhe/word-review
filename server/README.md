@@ -10,7 +10,7 @@
 
 ## 放新材料
 
-把新的台词本 PDF 和生词 PDF 放到这个文件夹后，在网页左侧点“扫描材料”。
+把新的台词本 PDF 和生词 PDF 放到 `data/pdfs/` 文件夹后，在网页左侧点“扫描材料”。
 
 系统会：
 
@@ -43,7 +43,7 @@
 - 会了：按 1、2、4、7、15、30、60、90 天逐步拉开。
 - 太简单：跳到更远的复习点。
 
-每点一次结果都会立刻保存到 `review_system/data/progress.json`。复习到一半关掉也没关系，已经点过结果的词会按新日期走，没点结果的词仍然留在今天。
+每点一次结果都会立刻保存到 `server/data/progress.json`。复习到一半关掉也没关系，已经点过结果的词会按新日期走，没点结果的词仍然留在今天。
 
 新词如果系统标记“待补充”，可以点“改这张卡”修正故事义和剧情提问。
 
@@ -58,14 +58,14 @@
 - 剧情提问（不直接写出答案）
 - 英文原句
 
-手动词卡会保存到 `review_system/data/manual_items.json`，并进入今日复习。重新扫描 PDF 时也会保留。
+手动词卡会保存到 `server/data/manual_items.json`，并进入今日复习。重新扫描 PDF 时也会保留。
 
 ## 配置
 
-项目专用配置在 `review_system/config/project_config.json`：
+项目专用配置在 `server/config/project_config.json`：
 
 - `episode_titles`：材料编号到标题的映射。
 - `context_overrides`：人工确认的故事义、剧情提问，以及可选的关联台词短语。
 - `word_aliases`：词表拼写和台词拼写不一致时的别名。
 
-开源或换材料时，参考 `review_system/config/project_config.example.json`。
+开源或换材料时，参考 `server/config/project_config.example.json`。

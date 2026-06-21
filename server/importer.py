@@ -636,10 +636,11 @@ def scan_workspace() -> dict[str, Any]:
             existing_number_keys.setdefault((normalize_word(str(item.get("word", ""))), item["no"]), []).append(item)
     config = load_config()
 
+    excluded_parts = {"server", "clients", "tmp", "__pycache__"}
     pdfs = [
         path
         for path in WORKSPACE_ROOT.rglob("*.pdf")
-        if "review_system" not in path.parts and "tmp" not in path.parts
+        if not (set(path.parts) & excluded_parts)
     ]
     classifications = {str(path): classify_pdf(path) for path in pdfs}
 
