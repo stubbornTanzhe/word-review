@@ -1,5 +1,6 @@
 package com.example.wordreview.data.remote
 
+import com.example.wordreview.data.model.HealthResponseDto
 import com.example.wordreview.data.model.ReviewRequestDto
 import com.example.wordreview.data.model.ReviewResponseDto
 import com.example.wordreview.data.model.SessionResponseDto

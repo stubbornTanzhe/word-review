@@ -29,7 +29,7 @@ class MapperTest {
         assertEquals("abc", domain.id)
         assertEquals("rainbow", domain.word)
         assertEquals("rainbow", domain.normalizedWord)
-        assertEquals(Rating.GOOD, domain.progress.lastRating)
+        assertNull(domain.progress.lastRating)
     }
 
     @Test

@@ -5,6 +5,8 @@ import com.example.wordreview.domain.model.ReviewItem
 import com.example.wordreview.domain.model.ReviewProgress
 import com.example.wordreview.domain.model.ReviewRecord
 import java.time.LocalDate
+import javax.inject.Inject
+import javax.inject.Singleton
 
 /**
  * Mirrors the server's `update_review` (see server/app.py) so the client can
@@ -12,7 +14,8 @@ import java.time.LocalDate
  * confirms. The server response remains authoritative; this is a client-side
  * shadow used only for optimistic display.
  */
-class ReviewScheduler {
+@Singleton
+class ReviewScheduler @Inject constructor() {
 
     fun applyRating(
         progress: ReviewProgress,

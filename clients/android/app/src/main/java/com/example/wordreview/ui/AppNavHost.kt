@@ -2,7 +2,7 @@ package com.example.wordreview.ui
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Catalog
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.School
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Icon
@@ -26,7 +26,7 @@ import com.example.wordreview.ui.settings.SettingsScreen
 
 private sealed class Dest(val route: String, val label: String, val icon: ImageVector) {
     object Review : Dest("review", "复习", Icons.Filled.School)
-    object Bank : Dest("bank", "词库", Icons.Filled.Catalog)
+    object Bank : Dest("bank", "词库", Icons.AutoMirrored.Filled.List)
     object Settings : Dest("settings", "设置", Icons.Filled.Settings)
 }
 

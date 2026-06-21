@@ -18,7 +18,7 @@ class ImageUrlResolver @Inject constructor(
         val base = holder.parsed()
         val relative = if (path.startsWith("/")) path else "/$path"
         return runCatching {
-            base.toBuilder()
+            base.newBuilder()
                 .encodedPath(relative)
                 .build()
         }.getOrNull()
