@@ -9,10 +9,11 @@
 - 扫描本地 PDF：自动识别台词本 PDF 和生词表 PDF。
 - 生成词卡：单词、前后台词、剧情提问、故事义答案、页面配图。
 - 手动录入：没有 PDF 或扫描不准时，可直接在页面录入词卡。
-- 读音：使用浏览器自带英文语音播放单词和原句。
+- 读音：使用浏览器自带英文语音播放单词和原句，并支持语速调节。
 - 间隔复习：按温和版记忆曲线安排下次复习。
 - 错词复盘：点“不会”的卡会在本轮最后再出现一次。
 - 本地保存：进度保存在 `server/data/progress.json`。
+- 自动生成候选生词表：没有现成生词 PDF 时，可运行 `python3 generate_vocab.py` 从台词本自动提取高频词并生成候选表。
 
 ## 新手先看这里（Windows）
 
@@ -48,13 +49,15 @@ python3 server/app.py --open
 
 ## 在平板上复习
 
+Android 平板原生客户端已实现，工程在 `clients/android/`，详见 `clients/android/README.md`。
+
 服务端默认只监听 `127.0.0.1`，平板必须能连到这台机器才能使用 Android 客户端。让平板和这台电脑连同一个 Wi-Fi，然后用 `--lan` 启动：
 
 ```bash
 python3 server/app.py --lan --open
 ```
 
-启动时控制台会打印出局域网 IP（例如 `http://192.168.1.10:8765`），把这个地址填到 Android 客户端的「设置 → 服务地址」里就行。Android 工程在 `clients/android/`，详见 `clients/android/README.md`。
+启动时控制台会打印出局域网 IP（例如 `http://192.168.1.10:8765`），把这个地址填到 Android 客户端的「设置 → 服务地址」里即可。
 
 `--lan` 会绑定到 `0.0.0.0`，意味着同一 Wi-Fi 下的设备都能访问。本系统没有身份认证，**只在可信家庭网络使用**，不要在公共网络里这样启动。
 
@@ -69,7 +72,14 @@ PDF 必须能选中、复制出文字；纯扫描图片型 PDF 目前不会自�
 
 然后在网页左侧点“扫描材料”。
 
-如果没有生词 PDF，也可以点“手动录入”，直接输入单词、故事义、剧情提问和原句。
+如果没有生词 PDF，有两种方式：
+
+1. **自动生成候选生词表**：在项目根目录运行 `python3 generate_vocab.py`，它会扫描 `data/pdfs/` 里的台词本，自动提取高频候选词，生成：
+   - `data/pdfs/vocab_auto_generated.pdf`：可直接查看或打印的候选表
+   - `server/data/candidate_vocab.json`：候选词 JSON，可编辑补充中文释义后再扫描
+   
+   生成后先在 `candidate_vocab.json` 里补充中文释义，再点“扫描材料”导入。
+2. **手动录入**：直接在网页左侧点“手动录入”，输入单词、故事义、剧情提问和原句。
 
 第一次导入后，建议在词库里抽查几张卡：确认故事义、剧情提问和页面配图都对应正确；不准确的卡可以点“改这张卡”。
 
@@ -111,8 +121,18 @@ server/config/project_config.example.json
 - 黑色窗口说找不到 Python：重新安装上面链接里的 Python，并在安装时勾选 `Add python.exe to PATH`，然后重启电脑再双击启动文件。
 - 黑色窗口说安装失败：确认电脑能上网，关闭窗口后再双击一次；仍失败时，把窗口内容截图保存。
 - 浏览器没有打开：手动输入 `http://127.0.0.1:8765`。如果窗口显示的是其他端口，以窗口里的网址为准。
-- 没有英文读音：优先用 Microsoft Edge 或 Chrome；仍无声音时检查系统音量和英文语音包。
+- 没有英文读音：优先用 Microsoft Edge 或 Chrome；仍无声音时检查系统音量和英文语音包。页面右上角可拖动滑块调节语速。
 - 词义或配图不对：在页面打开“词库”，点对应词卡后用“改这张卡”修正；图片型 PDF 则需要 OCR 或手动录入。
+
+## 运行测试
+
+项目已包含 pytest 测试，覆盖 HTTP API、静态文件路由和路径安全等基础行为。在仓库根目录运行：
+
+```bash
+python3 -m pytest server/tests/
+```
+
+测试会启动一个临时 HTTP 服务，并读写真实的 `server/data/` 数据文件（包括 `items.json` 和 `progress.json`）。运行前建议先备份 `server/data/progress.json`，并确保 `server/data/items.json` 已生成（可通过网页“扫描材料”或已有数据）。
 
 ## 换电脑与备份
 
@@ -126,12 +146,15 @@ server/config/project_config.example.json
 
 - `*.pdf`
 - `server/data/`
+- `server/config/project_config.json`
 - `__pycache__/`
+- Android 构建产物（`clients/android/.gradle/`、`build/`、`local.properties` 等）
 
-原因是 PDF 通常有版权，`data/` 是本地生成的图片、词卡和个人复习进度。
+原因是 PDF 通常有版权，`data/` 是本地生成的图片、词卡和个人复习进度，`project_config.json` 可能包含具体读物或学习数据。
 
 ## 文档
 
 - [系统说明](server/README.md)
+- [Android 平板客户端说明](clients/android/README.md)
 - [Android 平板客户端实现计划](docs/superpowers/plans/2026-06-21-android-pad-client.md)
 - [通用性 Review](docs/GENERALITY_REVIEW.md)
