@@ -7,7 +7,9 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
@@ -54,8 +56,41 @@ fun SettingsScreen() {
                 )
                 Button(onClick = { viewModel.saveBaseUrl() }) { Text("保存") }
             }
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                OutlinedButton(
+                    onClick = { viewModel.ping() },
+                    enabled = !state.pingInFlight,
+                ) {
+                    if (state.pingInFlight) {
+                        CircularProgressIndicator(
+                            modifier = Modifier.padding(end = 8.dp),
+                            strokeWidth = 2.dp,
+                        )
+                    }
+                    Text("测试连接")
+                }
+                when (val result = state.pingResult) {
+                    is PingResult.Ok ->
+                        Text(
+                            "✅ server 可达 (${result.today})",
+                            color = MaterialTheme.colorScheme.primary,
+                            style = MaterialTheme.typography.bodySmall,
+                        )
+                    is PingResult.Failed ->
+                        Text(
+                            "❌ ${result.message}",
+                            color = MaterialTheme.colorScheme.error,
+                            style = MaterialTheme.typography.bodySmall,
+                        )
+                    null -> {}
+                }
+            }
             Text(
-                "服务端要先绑定到局域网口,例如 python3 server/app.py --host 0.0.0.0",
+                "服务端要先绑定到局域网口,例如 python3 server/app.py --lan",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.outline,
             )

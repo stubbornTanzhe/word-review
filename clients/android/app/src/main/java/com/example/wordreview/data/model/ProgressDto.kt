@@ -70,3 +70,10 @@ data class SessionResponseDto(
     @SerialName("remaining_due") val remainingDue: Int = 0,
     @SerialName("next_due") val nextDue: String? = null,
 )
+
+@Serializable
+data class HealthResponseDto(
+    val ok: Boolean = false,
+    val version: Int = 1,
+    val today: String = "",
+)

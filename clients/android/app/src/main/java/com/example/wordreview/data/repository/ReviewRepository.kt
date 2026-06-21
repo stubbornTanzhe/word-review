@@ -19,6 +19,12 @@ class ReviewRepository @Inject constructor(
         api.session(limit).toDomain()
     }
 
+    suspend fun ping(): Boolean = withContext(Dispatchers.IO) {
+        runCatching { api.health() }
+            .getOrNull()
+            ?.ok == true
+    }
+
     suspend fun submitReview(itemId: String, rating: Rating, retryDone: Boolean): ReviewOutcome =
         withContext(Dispatchers.IO) {
             api.review(

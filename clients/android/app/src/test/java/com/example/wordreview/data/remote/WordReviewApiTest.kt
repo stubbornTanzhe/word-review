@@ -113,4 +113,18 @@ class WordReviewApiTest {
         assertEquals(1, response.intervalDays)
         assertEquals(1, response.progress.step)
     }
+
+    @Test
+    fun health_returnsOkVersion() = runBlocking {
+        server.enqueue(
+            MockResponse()
+                .setResponseCode(200)
+                .setBody("""{"ok": true, "version": 1, "today": "2026-06-21"}""")
+        )
+        val response = api.health()
+        val request = server.takeRequest()
+        assertEquals("GET /api/health HTTP/1.1", request.requestLine)
+        assertTrue(response.ok)
+        assertEquals(1, response.version)
+    }
 }

@@ -16,6 +16,9 @@ interface WordReviewApi {
     @GET("api/session")
     suspend fun session(@Query("limit") limit: Int = 12): SessionResponseDto
 
+    @GET("api/health")
+    suspend fun health(): HealthResponseDto
+
     @POST("api/review")
     suspend fun review(@Body body: ReviewRequestDto): ReviewResponseDto
 }
