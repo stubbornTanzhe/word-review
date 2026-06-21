@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "project_name": "Story Vocabulary Review",
+  "episode_titles": {
+    "1": "Example Story 1",
+    "2": "Example Story 2"
+  },
+  "context_overrides": {
+    "example": {
+      "answer": "故事里的中文意思",
+      "inference_hint": "可选：引导孩子关注英文搭配或句子位置，不写中文剧情",
+      "context_match": "可选：用来选择或关联台词的英文短语"
+    }
+  },
+  "word_aliases": {
+    "misspelled": ["corrected"]
+  },
+  "notes": [
+    "Copy this file to project_config.json and adjust it for your own materials.",
+    "context_overrides are optional, but useful when a dictionary meaning differs from the story meaning.",
+    "context_match can also connect a word to a related scene when the script PDF omits the exact spelling."
+  ]
+}

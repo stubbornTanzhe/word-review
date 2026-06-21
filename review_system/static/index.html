@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>故事词复习</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="side">
+        <div class="brand">
+          <div class="mark">Aa</div>
+          <div>
+            <h1>故事词复习</h1>
+            <p id="todayLabel">今天</p>
+          </div>
+        </div>
+
+        <div class="stats-grid" aria-live="polite">
+          <div>
+            <span id="dueCount">0</span>
+            <small>今日</small>
+          </div>
+          <div>
+            <span id="totalCount">0</span>
+            <small>词卡</small>
+          </div>
+          <div>
+            <span id="learnedCount">0</span>
+            <small>稳定</small>
+          </div>
+          <div>
+            <span id="checkCount">0</span>
+            <small>待看</small>
+          </div>
+        </div>
+
+        <div class="side-actions">
+          <button id="scanBtn" class="button primary" type="button">扫描材料</button>
+          <button id="manualBtn" class="button" type="button">手动录入</button>
+          <button id="resetBtn" class="button ghost" type="button">重置进度</button>
+        </div>
+
+        <div class="queue">
+          <div class="queue-head">
+            <span>今日队列</span>
+            <strong id="queueProgress">0 / 0</strong>
+          </div>
+          <ol id="queueList"></ol>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow" id="sourceLabel">Story</p>
+            <h2 id="sessionTitle">先从词进入故事</h2>
+          </div>
+          <button id="bankToggle" class="button compact" type="button">词库</button>
+        </header>
+
+        <section id="reviewView" class="review-layout">
+          <article class="prompt-panel">
+            <div class="word-row">
+              <span id="itemNo" class="chip">No.</span>
+              <span id="confidenceChip" class="chip muted">checked</span>
+            </div>
+            <div id="wordText" class="word">loading</div>
+            <p id="questionText" class="question">正在读取今天的任务...</p>
+
+            <div class="audio-actions" aria-label="读音">
+              <button id="speakWordBtn" class="audio-button" type="button">
+                <span class="play-mark" aria-hidden="true"></span>
+                <span>单词读音</span>
+              </button>
+              <button id="speakSentenceBtn" class="audio-button" type="button">
+                <span class="play-mark" aria-hidden="true"></span>
+                <span>原句读音</span>
+              </button>
+              <span id="voiceStatus" class="voice-status" aria-live="polite"></span>
+            </div>
+
+            <div class="step-list">
+              <div class="step active">
+                <span>1</span>
+                <p>先读带这个词的英文短句。</p>
+              </div>
+              <div class="step">
+                <span>2</span>
+                <p>再听英文上下句和看画面。</p>
+              </div>
+              <div class="step">
+                <span>3</span>
+                <p>先说故事义，再看答案。</p>
+              </div>
+            </div>
+
+            <div class="reveal-actions">
+              <button id="hintBtn" class="button" type="button">英文线索</button>
+              <button id="sentenceBtn" class="button" type="button">英文上下句</button>
+              <button id="answerBtn" class="button primary" type="button">看答案</button>
+            </div>
+
+            <div id="hintBox" class="reveal-box hidden"></div>
+            <div id="sentenceBox" class="reveal-box hidden"></div>
+            <div id="answerBox" class="answer-box hidden">
+              <label>故事义</label>
+              <strong id="answerText"></strong>
+              <p id="guideText"></p>
+            </div>
+
+            <div id="ratingRow" class="rating-row hidden">
+              <button data-rating="again" class="rating again" type="button">不会</button>
+              <button data-rating="hard" class="rating hard" type="button">有点会</button>
+              <button data-rating="good" class="rating good" type="button">会了</button>
+              <button data-rating="easy" class="rating easy" type="button">太简单</button>
+            </div>
+          </article>
+
+          <aside class="story-panel">
+            <div class="image-wrap">
+              <img id="storyImage" alt="故事页面配图" />
+              <div id="imageFallback" class="image-fallback">没有匹配到页面图</div>
+            </div>
+            <dl class="context-list">
+              <div>
+                <dt>集数</dt>
+                <dd id="episodeText">-</dd>
+              </div>
+              <div>
+                <dt>角色</dt>
+                <dd id="speakerText">-</dd>
+              </div>
+              <div>
+                <dt>页码</dt>
+                <dd id="pageText">-</dd>
+              </div>
+            </dl>
+            <button id="editBtn" class="button ghost full" type="button">改这张卡</button>
+          </aside>
+        </section>
+
+        <section id="bankView" class="bank-view hidden">
+          <div class="bank-head">
+            <div>
+              <p class="eyebrow">词库</p>
+              <h2>所有词卡</h2>
+            </div>
+            <input id="searchInput" type="search" placeholder="搜索单词、答案或集数" />
+          </div>
+          <div id="bankList" class="bank-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="editDialog">
+      <form method="dialog" class="edit-form">
+        <h3>改这张卡</h3>
+        <label>
+          故事义
+          <input id="editAnswer" type="text" />
+        </label>
+        <label>
+          英文线索
+          <input id="editHint" type="text" />
+        </label>
+        <div class="dialog-actions">
+          <button id="saveEditBtn" class="button primary" type="button">保存</button>
+          <button class="button ghost" value="cancel" type="submit">取消</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="manualDialog">
+      <form method="dialog" class="edit-form">
+        <h3>手动录入词卡</h3>
+        <label>
+          单词
+          <input id="manualWord" type="text" autocomplete="off" />
+        </label>
+        <label>
+          故事义
+          <input id="manualAnswer" type="text" />
+        </label>
+        <label>
+          英文线索
+          <input id="manualHint" type="text" />
+        </label>
+        <label>
+          英文原句
+          <input id="manualSentence" type="text" />
+        </label>
+        <label>
+          材料/集数
+          <input id="manualEpisode" type="text" placeholder="例如 Book 1 / Unit 3 / Chapter 5" />
+        </label>
+        <label>
+          角色/说话人
+          <input id="manualSpeaker" type="text" />
+        </label>
+        <div class="dialog-actions">
+          <button id="saveManualBtn" class="button primary" type="button">加入复习</button>
+          <button class="button ghost" value="cancel" type="submit">取消</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
