@@ -1,3 +1,5 @@
+const DEFAULT_SPEECH_RATE = 0.8;
+
 const state = {
   allItems: [],
   sessionItems: [],
@@ -6,6 +8,7 @@ const state = {
   currentItem: null,
   bankOpen: false,
   voices: [],
+  speechRate: Number(localStorage.getItem("reviewSpeechRate") || DEFAULT_SPEECH_RATE),
 };
 
 const $ = (id) => document.getElementById(id);
@@ -46,12 +49,24 @@ function loadVoices() {
 function chooseEnglishVoice() {
   const voices = state.voices.length ? state.voices : window.speechSynthesis.getVoices();
   const english = voices.filter((voice) => /^en[-_]/i.test(voice.lang || ""));
-  return (
-    english.find((voice) => /jenny|aria|guy|natural|online/i.test(voice.name)) ||
-    english.find((voice) => /us|uk|gb/i.test(voice.lang)) ||
-    english[0] ||
-    null
-  );
+  if (!english.length) return null;
+
+  // Prefer high-quality / neural voices, then known-good macOS voices.
+  const priorities = [
+    /jenny|aria|guy|natural|online|premium|enhanced|neural/i,
+    /samantha|victoria|alex|allison|kate|fred/i,
+    /google us english|google uk english/i,
+    /microsoft (david|zira|mark|susan|hazel|george)/i,
+  ];
+  for (const pattern of priorities) {
+    const match = english.find((voice) => pattern.test(voice.name));
+    if (match) return match;
+  }
+
+  // Fallback to explicit locale: en-US / en-GB.
+  const us = english.find((voice) => /^en[-_]us$/i.test(voice.lang));
+  const gb = english.find((voice) => /^en[-_]gb$/i.test(voice.lang));
+  return us || gb || english[0];
 }
 
 function updateVoiceButtons() {
@@ -98,7 +113,7 @@ function speakEnglish(text, mode) {
   const utterance = new SpeechSynthesisUtterance(clean);
   utterance.voice = voice;
   utterance.lang = voice.lang || "en-US";
-  utterance.rate = mode === "word" ? 0.72 : 0.82;
+  utterance.rate = state.speechRate;
   utterance.pitch = 1;
 
   const button = mode === "word" ? $("speakWordBtn") : $("speakSentenceBtn");
@@ -417,6 +432,19 @@ async function saveManualItem() {
   }
 }
 
+function initRateSlider() {
+  const slider = $("rateSlider");
+  const value = $("rateValue");
+  if (!slider || !value) return;
+  slider.value = state.speechRate;
+  value.textContent = `${state.speechRate.toFixed(2)}x`;
+  slider.addEventListener("input", () => {
+    state.speechRate = Number(slider.value);
+    value.textContent = `${state.speechRate.toFixed(2)}x`;
+    localStorage.setItem("reviewSpeechRate", String(state.speechRate));
+  });
+}
+
 function bindEvents() {
   if (speechSupported()) {
     loadVoices();
@@ -424,6 +452,7 @@ function bindEvents() {
   } else {
     updateVoiceButtons();
   }
+  initRateSlider();
   $("speakWordBtn").addEventListener("click", () => speakEnglish(getWordAudioText(state.currentItem), "word"));
   $("speakSentenceBtn").addEventListener("click", () => speakEnglish(state.currentItem?.sentence || "", "sentence"));
   $("hintBtn").addEventListener("click", () => $("hintBox").classList.toggle("hidden"));

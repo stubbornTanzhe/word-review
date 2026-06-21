@@ -353,6 +353,34 @@ h1 {
   font-size: 13px;
 }
 
+.rate-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.rate-control label {
+  flex-shrink: 0;
+}
+
+.rate-control input[type="range"] {
+  flex: 1;
+  min-width: 120px;
+  max-width: 260px;
+  cursor: pointer;
+}
+
+.rate-control span {
+  flex-shrink: 0;
+  min-width: 44px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
 .step-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
