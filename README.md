@@ -46,6 +46,18 @@ python3 -m pip install --user -r requirements.txt
 python3 server/app.py --open
 ```
 
+## 在平板上复习
+
+服务端默认只监听 `127.0.0.1`，平板必须能连到这台机器才能使用 Android 客户端。让平板和这台电脑连同一个 Wi-Fi，然后用 `--lan` 启动：
+
+```bash
+python3 server/app.py --lan --open
+```
+
+启动时控制台会打印出局域网 IP（例如 `http://192.168.1.10:8765`），把这个地址填到 Android 客户端的「设置 → 服务地址」里就行。Android 工程在 `clients/android/`，详见 `clients/android/README.md`。
+
+`--lan` 会绑定到 `0.0.0.0`，意味着同一 Wi-Fi 下的设备都能访问。本系统没有身份认证，**只在可信家庭网络使用**，不要在公共网络里这样启动。
+
 ## 准备材料
 
 把材料放到 `data/pdfs/` 文件夹（与 `start_review_system.bat` 同一个项目根下），不要放进 `server/` 文件夹：

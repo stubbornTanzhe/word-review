@@ -107,6 +107,7 @@ python3 server/app.py --open
 --port      默认 8765（若被占用会自动尝试 8766~8794）
 --open      启动后自动打开浏览器
 --no-scan   启动时不扫描 PDF（仍然可以之后在网页里点“扫描材料”）
+--lan       等价于 --host 0.0.0.0，并打印局域网 IP，方便平板访问
 ```
 
 ### 访问地址
@@ -116,6 +117,8 @@ python3 server/app.py --open
 ```text
 http://127.0.0.1:8765
 ```
+
+加 `--lan` 后会列出所有局域网地址（例如 `http://192.168.1.10:8765`），填到 Android 客户端的「设置 → 服务地址」即可。
 
 ---
 
@@ -130,6 +133,7 @@ HTTP 服务入口，同时负责复习进度调度：
 - API 路由：
   - `GET /api/state`：全部词卡与统计
   - `GET /api/session`：今日到期队列（默认 limit=12）
+  - `GET /api/health`：连通性探测，返回 `{ok: true, version, today}`
   - `POST /api/scan`：扫描工作目录 PDF 并重新生成 `items.json`
   - `POST /api/review`：提交复习结果（`again/hard/good/easy`）
   - `POST /api/item`：编辑单张词卡的故事义/剧情提问

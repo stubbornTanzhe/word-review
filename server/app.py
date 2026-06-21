@@ -312,6 +312,9 @@ class ReviewHandler(BaseHTTPRequestHandler):
             limit = int(query.get("limit", ["12"])[0])
             self.send_json(due_session(limit=max(1, min(40, limit))))
             return
+        if parsed.path == "/api/health":
+            self.send_json({"ok": True, "version": 1, "today": today_iso()})
+            return
         self.send_error(HTTPStatus.NOT_FOUND)
 
     def do_POST(self) -> None:
@@ -402,25 +405,59 @@ def choose_port(host: str, preferred: int) -> int:
     raise RuntimeError("No free port found")
 
 
+def detect_lan_addresses() -> list[str]:
+    addresses: list[str] = []
+    try:
+        hostname = socket.gethostname()
+        infos = socket.getaddrinfo(hostname, None, proto=socket.IPPROTO_TCP)
+        for info in infos:
+            ip = info[4][0]
+            if ":" in ip:
+                continue
+            if ip.startswith("127.") or ip in addresses:
+                continue
+            addresses.append(ip)
+    except Exception:
+        pass
+    return addresses
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Story vocabulary review system")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", default=8765, type=int)
     parser.add_argument("--open", action="store_true")
     parser.add_argument("--no-scan", action="store_true")
+    parser.add_argument(
+        "--lan",
+        action="store_true",
+        help="Bind to 0.0.0.0 so tablets on the same Wi-Fi can reach the server",
+    )
     args = parser.parse_args()
+
+    host = "0.0.0.0" if args.lan else args.host
 
     if not args.no_scan:
         result = scan_workspace()
         load_progress(result.get("items", []))
         print(f"Loaded {result['stats']['items']} cards from {result['stats']['vocab_pdfs']} vocab PDF(s).")
 
-    port = choose_port(args.host, args.port)
-    url = f"http://{args.host}:{port}"
-    server = ThreadingHTTPServer((args.host, port), ReviewHandler)
+    port = choose_port(host, args.port)
+    url = f"http://{host}:{port}"
+    server = ThreadingHTTPServer((host, port), ReviewHandler)
     print(f"Story vocabulary review is running at {url}")
+    if host == "0.0.0.0":
+        lan_ips = detect_lan_addresses()
+        if lan_ips:
+            print("Clients on the same Wi-Fi can use one of:")
+            for ip in lan_ips:
+                print(f"  http://{ip}:{port}")
+            print("Tip: Android app's Settings -> Server URL should point there.")
+        else:
+            print("Could not detect a LAN address; clients may not reach this server.")
     if args.open:
-        threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+        target = f"http://127.0.0.1:{port}"
+        threading.Timer(0.8, lambda: webbrowser.open(target)).start()
     try:
         server.serve_forever()
     except KeyboardInterrupt:

@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import socket
 import threading
+import urllib.error
 from http.server import ThreadingHTTPServer
 from typing import Any
 
@@ -68,3 +69,48 @@ def test_api_session_respects_limit(server_url: str) -> None:
     data = get_json(server_url + "/api/session?limit=3")
     assert data["limit"] == 3
     assert len(data["items"]) <= 3
+
+
+def test_api_health_returns_ok(server_url: str) -> None:
+    data = get_json(server_url + "/api/health")
+    assert data["ok"] is True
+    assert "today" in data
+    assert data["version"] == 1
+
+
+def test_api_review_round_trip(server_url: str) -> None:
+    state = get_json(server_url + "/api/session")
+    if not state["items"]:
+        return
+    item_id = state["items"][0]["id"]
+    body = json.dumps({"item_id": item_id, "rating": "good", "retry_done": False}).encode("utf-8")
+    req = urllib.request.Request(
+        server_url + "/api/review",
+        data=body,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=5) as resp:
+        result = json.loads(resp.read().decode("utf-8"))
+    assert result["item_id"] == item_id
+    assert result["rating"] == "good"
+    assert result["interval_days"] >= 1
+
+
+def test_api_review_rejects_unknown_rating(server_url: str) -> None:
+    state = get_json(server_url + "/api/session")
+    if not state["items"]:
+        return
+    item_id = state["items"][0]["id"]
+    body = json.dumps({"item_id": item_id, "rating": "bogus"}).encode("utf-8")
+    req = urllib.request.Request(
+        server_url + "/api/review",
+        data=body,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        urllib.request.urlopen(req, timeout=5)
+        assert False, "expected HTTP 400"
+    except urllib.error.HTTPError as exc:
+        assert exc.code == 400
