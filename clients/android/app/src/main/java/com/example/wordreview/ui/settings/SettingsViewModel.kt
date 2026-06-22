@@ -65,7 +65,7 @@ class SettingsViewModel @Inject constructor(
     val state: StateFlow<SettingsUiState> = allState.stateIn(
         scope = viewModelScope,
         started = SharingStarted.WhileSubscribed(5_000),
-        initialValue = SettingsUiState(baseUrlSaved = BaseUrlHolder.DEFAULT),
+        initialValue = SettingsUiState(baseUrlSaved = SettingsDataStore.DEFAULT_BASE_URL),
     )
 
     init {

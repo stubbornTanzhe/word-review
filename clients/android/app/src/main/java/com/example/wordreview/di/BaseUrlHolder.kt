@@ -1,5 +1,6 @@
 package com.example.wordreview.di
 
+import com.example.wordreview.data.local.SettingsDataStore
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -10,12 +11,13 @@ import javax.inject.Singleton
 /**
  * Holds the current server base URL so the OkHttp interceptor can rewrite
  * requests without rebuilding Retrofit when the user changes endpoint in
- * Settings. Defaults to the emulator loopback; the SettingsViewModel pushes
- * the persisted value into here on app start.
+ * Settings. Defaults to [SettingsDataStore.DEFAULT_BASE_URL] so the very
+ * first API call (before DataStore has emitted) already targets the right
+ * host instead of the stale emulator loopback.
  */
 @Singleton
 class BaseUrlHolder @Inject constructor() {
-    private val _url = MutableStateFlow(DEFAULT)
+    private val _url = MutableStateFlow(SettingsDataStore.DEFAULT_BASE_URL)
 
     val current: StateFlow<String> = _url.asStateFlow()
 
@@ -28,8 +30,4 @@ class BaseUrlHolder @Inject constructor() {
     }
 
     fun parsed(): okhttp3.HttpUrl = _url.value.toHttpUrl()
-
-    companion object {
-        const val DEFAULT = "http://10.0.2.2:8765"
-    }
 }
