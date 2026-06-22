@@ -2,12 +2,21 @@
 *.pdf
 
 # Generated app data.
-review_system/data/
-review_system/__pycache__/
+server/data/
+review_system/
+server/__pycache__/
 **/__pycache__/
 
+# Android build artifacts.
+clients/android/.gradle/
+clients/android/build/
+clients/android/app/build/
+clients/android/local.properties
+clients/android/*.iml
+clients/android/app/*.iml
+
 # Local project-specific overrides. Commit the example instead.
-review_system/config/project_config.json
+server/config/project_config.json
 *_story_vocab_context.md
 
 # Local runtime noise.
