@@ -40,10 +40,10 @@ fun PageImage(
     AsyncImage(
         model = url,
         contentDescription = "page ${item.page ?: ""}",
-        contentScale = ContentScale.Crop,
+        contentScale = ContentScale.Fit,
         modifier = Modifier
             .fillMaxWidth()
-            .height(220.dp)
+            .height(500.dp)
             .clip(RoundedCornerShape(16.dp)),
     )
 }
