@@ -44,9 +44,10 @@ class SettingsDataStore @Inject constructor(
     }
 
     companion object {
-        // Emulator can reach the host machine at 10.0.2.2; we use that as the
-        // out-of-the-box default so the app works in AVD without configuration.
-        const val DEFAULT_BASE_URL = "http://10.0.2.2:8765"
+        // Default points at the host's Tailscale IP so any device on the same
+        // tailnet (including the pad) works out of the box. Override in
+        // Settings if running without Tailscale (e.g. emulator -> 10.0.2.2).
+        const val DEFAULT_BASE_URL = "http://100.117.242.117:8765"
         const val DEFAULT_SPEECH_RATE = 0.85f
         const val MIN_RATE = 0.4f
         const val MAX_RATE = 1.6f
